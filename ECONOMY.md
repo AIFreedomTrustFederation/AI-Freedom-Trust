@@ -85,6 +85,16 @@ The Federation should prefer contribute-to-earn.
 
 Useful participation may earn recognition, access, opportunities, grants, bounties, service payments, or community trust. Rewards should be connected to real contribution and clear records.
 
+## Recursive Living Treasury (V37 — proposed doctrine extension)
+
+The economy is a living forest: settled service revenue and lawful funding nourish reserve roots; the treasury trunk preserves obligations and solvency; funded branches support applications and communities; verified work bears fruit; and reinvestment supplies seeds. Infinite circulation means continuity of productive relationships, not infinite nominal price, guaranteed return or perpetual creation of resources.
+
+The Federation should never authorize paid contributions beyond reconciled, legally available funding after existing obligations, protected reserves and unavoidable service costs. Reserve agreed compensation before work begins; preserve earned payables even during contraction. Memberships buy genuine services, not investment returns, recruitment rewards or governance power. Restricted funds, fiat cash, ATC, Pulse allowances and Circleunchain evidence remain distinct. Internal transfers and token issuance do not generate additional cash.
+
+Fibonacci proportions may allocate a finite funded envelope, fractal branching may distribute authority into nested circles, Mandelbrot patterns may inspire recursive stress tests, and toroidal circulation may express return and reinvestment. These are mathematical design tools and metaphors, not proof of economic stability. Preserve the Krystal Spiral emphasis on balanced expansion and contraction and the existing monetary constitution's bounded present authority. No spiritual, visual or AI-derived score can authorize monetary state.
+
+The canonical technical design is [AIFT-TREASURY-01 — Recursive Living Treasury and Solvency Engine](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/docs/recursive-living-treasury.md). Economic doctrine belongs here; monetary policy and the proposed operator accounting adapter belong in Aether_Coin_biozonecurrency. Circleunchain records consent, evidence and authorized settlement receipts; it does not by itself establish custody or payment capacity. Existing regulatory, labor, accounting, privacy, governance and independent verification gates remain mandatory. This extension is a design proposal, not enacted treasury policy or an authorization to move funds.
+
 ## Marketplace Integrity
 
 Listings should include:

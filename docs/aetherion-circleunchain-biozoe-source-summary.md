@@ -1630,3 +1630,8 @@ For today's live service and repository work:
 - The website should avoid old "just another blockchain" language.
 - The website should avoid implying a live token sale, custody product, production API, or audited network.
 - The next major build should define the Circleunchain system specification before expanding coin-specific pages.
+
+
+## V37 — Recursive Living Treasury design cross-reference
+
+The subsequent owner-directed treasury proposal is recorded in [AIFT-TREASURY-01 — Recursive Living Treasury and Solvency Engine](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/docs/recursive-living-treasury.md). It distinguishes real operating funds and liabilities from ATC issuance, Pulse allowances and Circleunchain evidence. Fibonacci allocation is confined to finite governed envelopes, with fractal nesting and Mandelbrot-inspired stress research under the Krystal Spiral's balanced expansion/contraction framing. No sacred pattern, historical asset assertion or recursive loop establishes spendable cash, reserve backing or guaranteed yield. Existing source synthesis remains historical; this cross-reference adds a proposed operational interpretation, not an amendment to the monetary constitution or authorization to activate conversion or settlement.

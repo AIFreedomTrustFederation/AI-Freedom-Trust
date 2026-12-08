@@ -369,6 +369,12 @@ If encoded into protocol design, this doctrine implies:
 - governance that balances stake with contribution, reputation, and stewardship
 - public language that frames distributions as inheritance and restoration, not charity
 
+## Recursive Living Treasury — V37 design extension
+
+Restoration before accumulation requires a funded, non-extractive allocation process. The proposed operator treasury preserves lawful existing obligations, reserves agreed compensation before work, replenishes protected reserves and allocates only genuine discretionary headroom. Fibonacci weights and recursive circle envelopes may organize that finite budget; neither creates purchasing power. The Krystal Spiral guides balanced contraction and expansion rather than mandatory exponential spending. Memberships, publishing, services and lawful restricted funding can support verified work; Circleunchain preserves consent and contribution evidence independently of monetary settlement. Do not infer cash compensation, custody, issuance, legal inheritance rights or guaranteed purchasing power from participation or sacred geometry.
+
+See [AIFT-TREASURY-01 — Recursive Living Treasury and Solvency Engine](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/docs/recursive-living-treasury.md) for the canonical technical proposal, separate ledgers, safeguards, acceptance criteria and required professional review. This extension preserves the existing doctrine-draft and public-claims boundary.
+
 ## Public Claims Boundary
 
 This document is a doctrine and concept architecture draft.
