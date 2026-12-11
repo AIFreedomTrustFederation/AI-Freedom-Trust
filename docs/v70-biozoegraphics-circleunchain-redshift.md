@@ -59,3 +59,7 @@ Universal, contribution, regenerative, stewardship and circulation issuance rema
 ## Implementation authority
 
 See the [V70 implementation specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/docs/v70-biozoegraphic-natives-redshift/docs/v70-biozoegraphic-natives-implementation.md) (review branch; switch to main after integration), [source summary](aetherion-circleunchain-biozoe-source-summary.md), [Genesis whitepaper](aetherion-genesis-whitepaper-alpha.md), [restorative economy](aetherion-restorative-civilization-economy.md), and [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/main/MONETARY-CONSTITUTION.md). Existing [native foundation PR #56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56) must be inspected and extended rather than duplicated. Constitutional changes require Article XVII governance; production monetary activity requires independent technical, economic and applicable legal acceptance.
+
+## V∞ civilization horizon
+
+See [The Biozoe Civilization Engine](biozoe-civilization-engine.md) for the expanded Internet of Living Relationships, BiozoeScript and BiozoeVM, Living Spectrum, Living Treasury, fractal sovereignty, Proof of Resurrection and sovereign technology horizons. This is a research and implementation direction, not an enacted constitutional amendment.
