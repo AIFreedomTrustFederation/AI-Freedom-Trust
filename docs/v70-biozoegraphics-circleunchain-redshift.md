@@ -10,6 +10,12 @@ CircleUnchain is the constitutional circulation infrastructure of a regenerative
 
 The proposed canonical human-facing spelling is **CircleUnchain**; existing published `Circleunchain` references remain compatible. Preserve existing repository slugs, paths, schema identifiers and compatibility aliases until versioned migrations are tested.
 
+## Biozoegraphic Integrity and Sovereign Authentication (V76.2)
+
+Biozoegraphic Integrity is the Federation's discipline of authenticating, protecting, verifying and preserving sovereign relationships. Sovereign Authentication names its identity and authenticity function. The proposed Sovereign Integrity Engine (SIE) supplies portable security services through Sovereign Integrity Providers. Use Sovereign Signature, Witness Key (public verification key), Sovereign Key (private key), Integrity Fingerprint, Sovereign Sealing, Authorized Unsealing, Integrity Verification and Verifiable Attestation in Federation-facing explanations. Distinguish signing from sealing, authentication from authorization, and evidence integrity from truth. The Sovereign Vessel is a participant interface, not inherently a custody service; Circle Harmonics addresses independently reviewed reconciliation and finality.
+
+These are architectural and vocabulary decisions, not invented mathematical primitives. Established security standards and exact implementation identifiers remain explicit in technical compatibility documentation, audits and interoperability work. No renamed operation inherits authority over identity, consent or money. See the [proposed Sovereign Integrity Engine contract](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/70adf4547162ecdde121e247a035eccff78ab9c4/docs/sovereign-integrity-engine.md) for technical correspondence, package ownership and cross-runtime acceptance. No runtime, package release or monetary activation is established by this doctrine.
+
 ## Twelve proposed Biozoegraphic Natives
 
 | Native | Meaning and authority boundary |
@@ -62,7 +68,7 @@ Universal, contribution, regenerative, stewardship and circulation issuance rema
 
 ## Implementation authority
 
-See the [V70 implementation specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/110b7307f4171b1166d244ebed0687a5712aaf41/docs/v70-biozoegraphic-natives-implementation.md) (pinned review candidate; update the reference after integration), [source summary](aetherion-circleunchain-biozoe-source-summary.md), [Genesis whitepaper](aetherion-genesis-whitepaper-alpha.md), [restorative economy](aetherion-restorative-civilization-economy.md), and [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md). Existing [native foundation PR #56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56) must be inspected and extended rather than duplicated. Constitutional changes require Article XVII governance; production monetary activity requires independent technical, economic and applicable legal acceptance.
+See the [V70 implementation specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/05360c400ecf908f62a59707bc4701a11a037506/docs/v70-biozoegraphic-natives-implementation.md) (integrated V70 baseline), [source summary](aetherion-circleunchain-biozoe-source-summary.md), [Genesis whitepaper](aetherion-genesis-whitepaper-alpha.md), [restorative economy](aetherion-restorative-civilization-economy.md), and [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md). Existing [native foundation PR #56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56) must be inspected and extended rather than duplicated. Constitutional changes require Article XVII governance; production monetary activity requires independent technical, economic and applicable legal acceptance.
 
 ## V∞ civilization horizon
 
