@@ -4,11 +4,11 @@ Status: proposed architectural doctrine and implementation direction, 2026-12-11
 
 ## Founding declaration
 
-Biozoe is the currency of infinite abundance: the opportunity to participate in creation and circulation must not terminate because a finite inventory has been exhausted. Every eligible person has equal standing in universal economic generation. No founder, investor, validator, wealthy holder or early participant has a superior baseline right. Infinite abundance means no terminal cap on authorized generation, not an infinite balance, infinite physical resources, guaranteed purchasing power or perpetual investment return.
+Biozoe is the living economy of infinite abundance; Biozoe Coin is its proposed currency expression: the opportunity to participate in creation and circulation must not terminate because a finite inventory has been exhausted. Every eligible person has equal standing in universal economic generation. No founder, investor, validator, wealthy holder or early participant has a superior baseline right. Infinite abundance means no terminal cap on authorized generation, not an infinite balance, infinite physical resources, guaranteed purchasing power or perpetual investment return.
 
 CircleUnchain is the constitutional circulation infrastructure of a regenerative living economy. Biozoegraphics is the proposed discipline of representing, authenticating, remembering, harmonizing and circulating sovereign relationships and living value. Biozoegraphic Natives are its application-level protocol operations; they are not novel cryptographic algorithms. Standard independently reviewed signatures, hashing, encryption and key management remain security foundations behind replaceable interfaces. No blockchain, cryptocurrency, external coin, Solidity virtual machine or external anchoring service should be required for native liveness.
 
-The canonical human-facing spelling is **CircleUnchain**. Preserve existing repository slugs, paths, schema identifiers and compatibility aliases until versioned migrations are tested.
+The proposed canonical human-facing spelling is **CircleUnchain**; existing published `Circleunchain` references remain compatible. Preserve existing repository slugs, paths, schema identifiers and compatibility aliases until versioned migrations are tested.
 
 ## Twelve proposed Biozoegraphic Natives
 
@@ -35,10 +35,14 @@ A circle has its own purpose, membership, permissions, policy revisions, causal 
 | --- | --- | --- |
 | Blackshift | Origin and unmanifest potential | Genesis and reserve/resource foundations; no separate coin implied. |
 | Redshift | Past, remembrance, inheritance | Redshift Coin: cultural and historical memory, restorative contribution. |
+| Orangeshift | Imagination and creation | No separate currency proposed; authorship and creative production. |
+| Yellowshift | Intention in motion, communications | No separate currency proposed; voluntary coordination and communication. |
 | Greenshift | Present, regeneration | Present productive capacity, ecology, care and mutual aid. |
-| Blueshift | Future, emergence | Research, creation, innovation and new opportunities. |
-| Purpleshift | Integration | Knowledge, intelligence and relational harmonization. |
+| Blueshift | Future, emergence | Discovery, knowledge, Mysterion Cortex, research and new opportunities. |
+| Purpleshift | Integration | Relational harmonization and integrated runtime experiences; no separate currency implied. |
 | Whiteshift | Wholeness | Unified participation in abundance, not an elevated rank or forced currency conversion. |
+
+The eight experience phases follow the [published Federation Living Spectrum contract](https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/blob/231d7030aa05635fd48ea1f583cd270927b8323b/assets/living-spectrum/federation.json). The economic associations are proposals, not changes to application identity. Biozoe refers to the broader living-economy program and participation interface; Biozoegraphics to the computational discipline; Biozoecurrency to the currency family; Biozoe Coin to a distinct proposed currency.
 
 Past, Present and Future continually enrich each other: inherited capacity is transformed through present activity into future possibilities, which in turn become inherited capacity. The Living Spectrum, Tree of Emergence, Krystal Spiral and Eternal Now provide symbolic design language, not empirical proof of monetary stability or authorization.
 
@@ -58,7 +62,7 @@ Universal, contribution, regenerative, stewardship and circulation issuance rema
 
 ## Implementation authority
 
-See the [V70 implementation specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/docs/v70-biozoegraphic-natives-redshift/docs/v70-biozoegraphic-natives-implementation.md) (review branch; switch to main after integration), [source summary](aetherion-circleunchain-biozoe-source-summary.md), [Genesis whitepaper](aetherion-genesis-whitepaper-alpha.md), [restorative economy](aetherion-restorative-civilization-economy.md), and [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/main/MONETARY-CONSTITUTION.md). Existing [native foundation PR #56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56) must be inspected and extended rather than duplicated. Constitutional changes require Article XVII governance; production monetary activity requires independent technical, economic and applicable legal acceptance.
+See the [V70 implementation specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/110b7307f4171b1166d244ebed0687a5712aaf41/docs/v70-biozoegraphic-natives-implementation.md) (pinned review candidate; update the reference after integration), [source summary](aetherion-circleunchain-biozoe-source-summary.md), [Genesis whitepaper](aetherion-genesis-whitepaper-alpha.md), [restorative economy](aetherion-restorative-civilization-economy.md), and [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md). Existing [native foundation PR #56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56) must be inspected and extended rather than duplicated. Constitutional changes require Article XVII governance; production monetary activity requires independent technical, economic and applicable legal acceptance.
 
 ## V∞ civilization horizon
 
