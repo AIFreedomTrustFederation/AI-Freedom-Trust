@@ -10,6 +10,12 @@ CircleUnchain is the constitutional circulation infrastructure of a regenerative
 
 The proposed canonical human-facing spelling is **CircleUnchain**; existing published `Circleunchain` references remain compatible. Preserve existing repository slugs, paths, schema identifiers and compatibility aliases until versioned migrations are tested.
 
+## Biozoegraphic Integrity and Sovereign Authentication (V76.2)
+
+Biozoegraphic Integrity is the Federation's discipline of authenticating, protecting, verifying and preserving sovereign relationships. Sovereign Authentication names its identity and authenticity function. The proposed Sovereign Integrity Engine (SIE) supplies portable security services through Sovereign Integrity Providers. Use Sovereign Signature, Witness Key (public verification key), Sovereign Key (private key), Integrity Fingerprint, Sovereign Sealing, Authorized Unsealing, Integrity Verification and Verifiable Attestation in Federation-facing explanations. Distinguish signing from sealing, authentication from authorization, and evidence integrity from truth. The Sovereign Vessel is a participant interface, not inherently a custody service; Circle Harmonics addresses independently reviewed reconciliation and finality.
+
+These are architectural and vocabulary decisions, not invented mathematical primitives. Established security standards and exact implementation identifiers remain explicit in technical compatibility documentation, audits and interoperability work. No renamed operation inherits authority over identity, consent or money. See the [proposed Sovereign Integrity Engine contract](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/70adf4547162ecdde121e247a035eccff78ab9c4/docs/sovereign-integrity-engine.md) for technical correspondence, package ownership and cross-runtime acceptance. No runtime, package release or monetary activation is established by this doctrine.
+
 ## Twelve proposed Biozoegraphic Natives
 
 | Native | Meaning and authority boundary |
@@ -46,6 +52,10 @@ The eight experience phases follow the [published Federation Living Spectrum con
 
 Past, Present and Future continually enrich each other: inherited capacity is transformed through present activity into future possibilities, which in turn become inherited capacity. The Living Spectrum, Tree of Emergence, Krystal Spiral and Eternal Now provide symbolic design language, not empirical proof of monetary stability or authorization.
 
+## V77 — Universal Sovereign Generation
+
+Every eligible person should have equal access to Federation generation under each currency's ratified covenant. Individuals, families, communities, enterprises and independent circles should be free to establish and govern their own lawful currencies through open CircleUnchain infrastructure, without purchasing a Federation currency, paying a token gatekeeper or surrendering sovereignty. Biozoegraphic Co-Generation permits a single voluntary session to request sovereign currency generation and independently claim available Federation entitlements. Creation of another currency is neither a prerequisite for Federation entitlement nor a means of multiplying it. Local currencies retain distinct issuance, accounting, governance and supply policies; no compulsory exchange, automatic matching mint, implied backing or guaranteed value. New Federation issuance authority requires separate governance ratification. See the [V77 Living Currency Factory and Co-Generation proposal](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/c91aafc64bb312a660689fab35ff46488eed5c8f/docs/v77-universal-sovereign-generation.md). This is not an enacted monetary amendment or authorization for production issuance.
+
 ## Redshift Coin (RSC) — proposed
 
 Redshift is the Biozoecurrency of remembrance, civilizational inheritance and restoration. Wealth depends in part on inherited language, science, culture, infrastructure, art and accumulated work. Redshift recognizes preservation, attribution, recovery and restoration of that inheritance without claiming ownership of another person's history.
@@ -62,7 +72,7 @@ Universal, contribution, regenerative, stewardship and circulation issuance rema
 
 ## Implementation authority
 
-See the [V70 implementation specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/110b7307f4171b1166d244ebed0687a5712aaf41/docs/v70-biozoegraphic-natives-implementation.md) (pinned review candidate; update the reference after integration), [source summary](aetherion-circleunchain-biozoe-source-summary.md), [Genesis whitepaper](aetherion-genesis-whitepaper-alpha.md), [restorative economy](aetherion-restorative-civilization-economy.md), and [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md). Existing [native foundation PR #56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56) must be inspected and extended rather than duplicated. Constitutional changes require Article XVII governance; production monetary activity requires independent technical, economic and applicable legal acceptance.
+See the [V70 implementation specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/05360c400ecf908f62a59707bc4701a11a037506/docs/v70-biozoegraphic-natives-implementation.md) (integrated V70 baseline), [source summary](aetherion-circleunchain-biozoe-source-summary.md), [Genesis whitepaper](aetherion-genesis-whitepaper-alpha.md), [restorative economy](aetherion-restorative-civilization-economy.md), and [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md). Existing [native foundation PR #56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56) must be inspected and extended rather than duplicated. Constitutional changes require Article XVII governance; production monetary activity requires independent technical, economic and applicable legal acceptance.
 
 ## V∞ civilization horizon
 
