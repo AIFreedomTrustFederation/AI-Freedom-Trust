@@ -52,6 +52,10 @@ The eight experience phases follow the [published Federation Living Spectrum con
 
 Past, Present and Future continually enrich each other: inherited capacity is transformed through present activity into future possibilities, which in turn become inherited capacity. The Living Spectrum, Tree of Emergence, Krystal Spiral and Eternal Now provide symbolic design language, not empirical proof of monetary stability or authorization.
 
+## V77 — Universal Sovereign Generation
+
+Every eligible person should have equal access to Federation generation under each currency's ratified covenant. Individuals, families, communities, enterprises and independent circles should be free to establish and govern their own lawful currencies through open CircleUnchain infrastructure, without purchasing a Federation currency, paying a token gatekeeper or surrendering sovereignty. Biozoegraphic Co-Generation permits a single voluntary session to request sovereign currency generation and independently claim available Federation entitlements. Creation of another currency is neither a prerequisite for Federation entitlement nor a means of multiplying it. Local currencies retain distinct issuance, accounting, governance and supply policies; no compulsory exchange, automatic matching mint, implied backing or guaranteed value. New Federation issuance authority requires separate governance ratification. See the [V77 Living Currency Factory and Co-Generation proposal](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/c91aafc64bb312a660689fab35ff46488eed5c8f/docs/v77-universal-sovereign-generation.md). This is not an enacted monetary amendment or authorization for production issuance.
+
 ## Redshift Coin (RSC) — proposed
 
 Redshift is the Biozoecurrency of remembrance, civilizational inheritance and restoration. Wealth depends in part on inherited language, science, culture, infrastructure, art and accumulated work. Redshift recognizes preservation, attribution, recovery and restoration of that inheritance without claiming ownership of another person's history.
