@@ -56,6 +56,10 @@ Infinite abundance is the endless opportunity for authorized generation and prod
 
 The current [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md) remains authoritative, including equal validator votes, five issuance classes, offline entitlements, historical demurrage, supply accounting, no privileged allocations and bounded conversion. No generic discretionary mint, compulsory creed, human worth score or guaranteed appreciation. Older collateral examples describe a separate governed capacity, not automatic monetary authority.
 
+## V77 — Universal Sovereign Generation
+
+The Living Currency Factory extends sovereign economic participation: individuals and independent circles may define their own lawful currencies, while eligible people may claim Federation currency entitlements under the respective ratified covenants. Biozoegraphic Co-Generation coordinates both in one voluntary session without merging monetary authority. No purchase of a Federation coin, compulsory conversion, privileged creation, automatic matching issuance, or multiplication of baseline entitlements. Independent currencies preserve separate namespace, governance and supply; their units imply no Federation backing. Federation entitlements remain accessible without creating a currency. Initial acceptance is nonmonetary and synthetic only; see the [V77 engineering proposal](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/c91aafc64bb312a660689fab35ff46488eed5c8f/docs/v77-universal-sovereign-generation.md). No enacted amendment or production authority is implied.
+
 ## 5. Living Treasury and CircleCommons
 
 The Tree of Life economic model becomes a network of real productive capacity: ancestral capital and actual reserves as roots; coordinated treasury and solvency as trunk; voluntary stewardship, productive capacity and service commitments as branches; delivered services and recognized contributions as fruit; reinvestment and renewed capacity as seeds.
