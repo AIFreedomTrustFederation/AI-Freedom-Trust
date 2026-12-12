@@ -25,10 +25,14 @@ Biozoegraphic Natives are application and protocol operations, not invented subs
 | --- | --- | --- |
 | Blackshift | Origin, latent possibility | Genesis, real reserve/resource foundations; no distinct coin implied |
 | Redshift | Past, remembrance | Redshift Coin (RSC, provisional): ancestry-independent civilizational inheritance, preservation and restoration |
+| Orangeshift | Imagination, creation | No separate currency proposed; authorship and creative production |
+| Yellowshift | Intention in motion, communications | No separate currency proposed; voluntary coordination and communication |
 | Greenshift | Present, living regeneration | Biozoe Coin: universal participation, ecology, care and present production |
-| Blueshift | Future, emergence | Emergence Coin (proposed): research, invention, education and future possibilities |
-| Purpleshift | Integration | Mysterion and intelligence instruments: knowledge, computation and harmonization |
+| Blueshift | Future, emergence | Mysterion Cortex, discovery and knowledge; Emergence Coin (proposed): research, invention, education and future possibilities |
+| Purpleshift | Integration | Integrated runtime experiences, computation and harmonization; no separate currency implied |
 | Whiteshift | Wholeness | AetherCoin as a proposed shared circulation medium, subject to existing ATC constitution |
+
+The eight experience phases follow the [published Federation Living Spectrum contract](https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/blob/231d7030aa05635fd48ea1f583cd270927b8323b/assets/living-spectrum/federation.json); the proposed currency associations do not change application identity. Biozoe is the broader program and participation interface, Biozoegraphics the computational discipline, Biozoecurrency the currency family, and Biozoe Coin a distinct proposed currency.
 
 FractalCoin, AIcoin/ICON and Singularity Coin/SING remain distinct specialized concept organs for memory/storage, intelligence/compute and reserve/escrow relationships respectively. Do not silently rename them, assign fixed prices or conflate their authority. The spectrum mapping is a symbolic architecture proposal, not established production monetary policy, scientific evidence or human ranking. Every new currency needs an independent namespace, lawful purpose, ratified issuance rules, accounting, evidence and explicit activation. No forced conversion or implied backing.
 
@@ -46,7 +50,7 @@ Infinite abundance is the endless opportunity for authorized generation and prod
 | Freedom of Circulation | Ordinary transfers, voluntary exchange, due process and meaningful exit. |
 | Living Equilibrium | Observe real economic conditions, simulate alternatives, and ratify policy within constitutional limits. |
 
-The current Monetary Constitution remains authoritative, including equal validator votes, five issuance classes, offline entitlements, historical demurrage, supply accounting, no privileged allocations and bounded conversion. No generic discretionary mint, compulsory creed, human worth score or guaranteed appreciation. Older collateral examples describe a separate governed capacity, not automatic monetary authority.
+The current [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md) remains authoritative, including equal validator votes, five issuance classes, offline entitlements, historical demurrage, supply accounting, no privileged allocations and bounded conversion. No generic discretionary mint, compulsory creed, human worth score or guaranteed appreciation. Older collateral examples describe a separate governed capacity, not automatic monetary authority.
 
 ## 5. Living Treasury and CircleCommons
 
@@ -89,9 +93,11 @@ BiozoeScript (language), BiozoeVM (bounded covenant execution), CircleFS (consen
 
 Genesis: native kernel and persistent memory. Awakening: instruction set and interpreter. Emergence: identity and independent nodes. Circulation: monetary policy parity and Currency Factory. Regeneration: Redshift and Living Treasury. Integration: native Federation applications. Independence: resilient packages, storage, networking and compute. Civilization: voluntary, interoperable living economies.
 
-Every generation requires actual executable artifacts, negative tests, independent acceptance, documented limitations and protected integration against main. Do not duplicate the existing native foundation PR #56. See the [V∞ engineering architecture](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/docs/v70-biozoegraphic-natives-redshift/docs/biozoe-civilization-engine-architecture.md) and [V70 engineering specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/57) for the proposed delivery plan. Production activation remains separate and gated.
+Every generation requires actual executable artifacts, negative tests, independent acceptance, documented limitations and protected integration against main. Do not duplicate the existing native foundation PR #56. See the [V∞ engineering architecture](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/110b7307f4171b1166d244ebed0687a5712aaf41/docs/biozoe-civilization-engine-architecture.md) and [V70 engineering specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/110b7307f4171b1166d244ebed0687a5712aaf41/docs/v70-biozoegraphic-natives-implementation.md) for the proposed delivery plan. Production activation remains separate and gated.
 
 ## Declaration of Living Civilization
+
+Proposed program declaration; not a verified verbatim founder quotation or ratified covenant.
 
 We shall not build our future upon the assumption that humanity must compete for the right to exist. We shall build systems in which knowledge may multiply through sharing, value may emerge through creation, memory may endure through remembrance, and sovereignty may flourish through relationship.
 
