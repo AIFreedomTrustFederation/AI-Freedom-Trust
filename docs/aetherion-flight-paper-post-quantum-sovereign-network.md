@@ -4,9 +4,70 @@ The Quantum-Resistant Sovereign Network for a Post-Centralized Digital Civilizat
 
 Draft type: Flight Paper
 
-Status: Source synthesis and flagship technical manifesto draft.
+Status: Living edition proposal with preserved historical source synthesis.
 
 AI Freedom Trust Federation
+
+## Living edition — December 13, 2026 (proposed revision)
+
+**Aetherion: the Internet of Living Relationships.** AI may extend our reach, but it must not inherit our agency. The Federation is conceived as a network of sovereign relationships through which knowledge, intelligence, authorship, memory and life-serving value may circulate without compulsory dependency. The original flight paper below is retained as a historical architectural foundation, not a statement of present deployment. Where its terminology or technical assumptions differ, the following proposed direction governs this editorial revision; binding constitutional and monetary policy remains unchanged.
+
+### 1. Constitutional roots and the living architecture
+
+AetherionCore is the proposed constitutional execution kernel, not a required Solidity contract. CircleUnchain is the shared causal and circulation substrate, positioned as the opposite of blockchain; Biozoe is positioned as the opposite of crypto. Biozoegraphics describes application-level operations for sovereign relationships. BiozoeScript and BiozoeVM are proposed declarative covenant and bounded execution systems. Historical chain interfaces are optional migration adapters, not dependencies for native liveness. Worlds Within Worlds describes nested, independent circles with explicit membership, purpose, scoped consent, revocation, appeal and exit. A relationship does not imply ownership or authority over another circle. Holographic structure means the whole may be represented in a part without replicating private records or enabling surveillance.
+
+### 2. Twelve living operations
+
+| Native | Bounded responsibility |
+| --- | --- |
+| Genesis | Establish identity, circle or currency under a versioned covenant. |
+| Generation | Create units only under explicit monetary authority and bounded issuance rules. |
+| Witness | Authenticate evidence and provenance without equating a signature with truth. |
+| Remembrance | Preserve scoped causal memory and correction references. |
+| Consent | Grant, constrain, expire and revoke purpose-specific authority. |
+| Harmony | Reconcile conflicts under independently authorized validation. |
+| Circulation | Settle consented transfers with supply conservation. |
+| Regeneration | Recognize evidenced restorative work under governed budgets. |
+| Restoration | Correct errors through due process without silent historical rewriting. |
+| Reflection | Publish only authorized, minimized projections. |
+| Emergence | Register new circles, currencies and covenants without escalating authority. |
+| Continuity | Recover verified checkpoints and rotate keys without reviving revoked rights. |
+
+These Natives are not invented replacements for established authentication, encryption or integrity primitives. Genesis/Emergence and Restoration/Continuity require precise versioned contracts and cross-runtime conformance. The original references to stake-weighted governance are historical possibilities, not authority to override equal validator power or the current monetary constitution. Native consensus must specify fault assumptions, quorum, partition behavior, equivocation evidence, durable finality and recovery; no production readiness is claimed.
+
+### 3. The Living Spectrum and the restorative economy
+
+Blackshift (origin), Redshift (past/remembrance), Orangeshift (imagination), Yellowshift (communication), Greenshift (present/regeneration), Blueshift (future/emergence), Purpleshift (integration) and Whiteshift (wholeness) organize the symbolic experience. These are not physical laws, security metrics or rankings of people. Infinite abundance means no terminal cap on authorized generation, not infinite purchasing power or physical resources. Equal baseline generation, zero premine, five distinct issuance classes, ordinary transfer freedom, bounded contribution budgets and supply conservation remain protected by current ATC policy. The Restorative Waterfall is a design proposal for prioritizing demonstrated need and repair in authorized programs, never a license to override equal baseline rights. Redshift Coin and Emergence Coin are proposed currency families; Biozoe Coin, AetherCoin, FractalCoin, AIcoin and Singularity Coin retain distinct proposed or existing policy boundaries. A voluntary Currency Factory may enable new covenant-defined currency families after namespace, issuance, governance and interoperability review. No new coin, mint entitlement, conversion, market price, reserve or investment return is established by this paper.
+
+Living Treasury and CircleCommons distinguish real cash, assets, reserves, liabilities, available resources, monetary balances and contribution records. A symbolic spiral, historical contribution or model output cannot establish backing or solvency. Proof of Remembrance and Proof of Resurrection are proposals for evidenced preservation and recovery; they must respect consent, deletion, intellectual property, lawful remedies and replay protection.
+
+### 4. A Federation of living organs
+
+AIFT-Genesis and the Federation Identity Center address identity, delegated access and recovery. AIFT-OS orchestrates scoped execution; AIFT-Runtime and Aetherion support local embodiment and memory; Hermes executes accountable work; AIFT-Forge distributes verifiable packages. Mysterion Cortex supports authorized relational intelligence; BookSmith protects authorship and consented preservation; MoBox and the Tree of Life game explore voluntary worlds. VPS and Sovereign Cloud support independent hosting; Federation Mail addresses private communications. AetherianGovernance supports deliberation, dissent, review and appeal. Each service has its own authorization and evidence boundary: neither common identity nor integration grants automatic access to another service's data or authority.
+
+Public development references as of this editorial date include [Identity Center PR 109](https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/pull/109), [native streaming PR 38](https://github.com/AIFreedomTrustFederation/AIFT-Runtime/pull/38), [local recall and erase PR 36](https://github.com/AIFreedomTrustFederation/AIFT-Runtime/pull/36), [signed announcements PR 224](https://github.com/AIFreedomTrustFederation/AIFT-OS/pull/224), [Cortex staged release PR 35](https://github.com/AIFreedomTrustFederation/c-848263/pull/35), [private mail PR 78](https://github.com/AIFreedomTrustFederation/VPS/pull/78), and [BookSmith illustration exporter PR 38](https://github.com/AIFreedomTrustFederation/booksmith-ai/pull/38). These were open development records when consulted, not accepted release attestations. Consult the [Federation evidence ledger](https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82) for dated executed evidence.
+
+### 5. Sovereign security and release discipline
+
+Continue standards-based post-quantum migration research using ML-KEM, ML-DSA and SLH-DSA with reviewed libraries, explicit algorithm suites, hybrid transition where justified, key rotation, revocation and interoperability tests. No algorithm choice alone certifies end-to-end quantum resistance. Preserve private data minimization, user-controlled memory, erasure and authenticated recovery. Cloudflare may provide a public delivery path while sovereign nodes, portable artifacts and independent operators pursue genuine provider exit. The production gate requires exact artifact provenance, real negative tests, independent acceptance and verified promotion; a staged artifact, test result or reachable website cannot substitute for live acceptance. AI agents may propose and execute scoped work, never silently consent, mint, approve their own evidence or inherit human constitutional authority.
+
+### 6. Implementation generations
+
+Genesis (native kernel and persistent memory); Awakening (deterministic operations and interpreter); Emergence (identity and independent nodes); Circulation (policy parity and Currency Factory); Regeneration (living treasury and restoration); Integration (native applications and shared identity); Independence (portable packages, storage, networking and compute); Civilization (voluntary interoperable living economies). Each generation requires bounded implementation, negative tests, independent review and protected integration. The development horizon includes CircleFS, CircleNet, CircleDB, CircleCompute, CircleDNS, BiozoePKG, CircleWorld, CircleOS, CircleLab and CircleCommons, as research concepts rather than released products.
+
+### Primary continuation sources
+
+- [V70 — Biozoegraphics, CircleUnchain and the Living Spectrum Economy](v70-biozoegraphics-circleunchain-redshift.md)
+- [V∞ — The Biozoe Civilization Engine](biozoe-civilization-engine.md)
+- [Monetary Constitution (pinned reference)](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md)
+- [Native foundation PR 56](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/56)
+- [Original Flight Paper before this revision](https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust/blob/d9ab45734ebfe0b59c0bdae4cdc15f95d7049676/docs/aetherion-flight-paper-post-quantum-sovereign-network.md)
+
+This is an editorial and architectural proposal, not legal adoption, a deployed network, a live monetary instrument or a scientific validation. The historic PDF is not revised by this Markdown change.
+
+---
+
+## Historical foundation — original Flight Paper
 
 ## Executive Synthesis
 
