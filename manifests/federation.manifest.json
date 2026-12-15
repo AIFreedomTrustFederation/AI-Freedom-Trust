@@ -18,7 +18,9 @@
     "agents": "AGENTS.md",
     "holographicTrustArchitecture": "docs/holographic-trust-architecture.md",
     "constitutionalHolographicTrustsChapter": "docs/constitutional-chapter-holographic-trusts.md",
-    "trustSeedTemplate": "templates/trust-seed/README.md"
+    "trustSeedTemplate": "templates/trust-seed/README.md",
+    "christicAwakening": "CHRISTIC_AWAKENING.md",
+    "twelveLivingStones": "TWELVE_LIVING_STONES.md"
   },
   "trustSeedPattern": {
     "templatePath": "templates/trust-seed",
@@ -28,6 +30,8 @@
   },
   "maturity": {
     "holographicTrustLayer": "doctrinal-conceptual",
-    "aetherCoreResearch": "exploratory-reproducible-awaiting-external-review"
+    "aetherCoreResearch": "exploratory-reproducible-awaiting-external-review",
+    "christicAwakening": "proposed-doctrine-not-adopted",
+    "twelveLivingStones": "proposed-covenant-not-implemented"
   }
 }
