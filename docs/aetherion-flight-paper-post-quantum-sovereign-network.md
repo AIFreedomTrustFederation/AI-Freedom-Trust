@@ -8,19 +8,19 @@ The quantum-resistant sovereign network vision
 
 Draft type: Flight Paper
 
-Status: Second Genesis Edition — living research manuscript, December 15, 2026. Engineering evidence incomplete; not final, a ratified amendment or production certification.
+Status: Second Genesis Edition — living research manuscript, December 15, 2026. Extended with Holographic Sovereign Inheritance, the Reverse Pyramid Economy and native value exchange. Engineering evidence incomplete; not final, a ratified amendment or production certification.
 
 AI Freedom Trust Federation
 
 ## Living edition — Second Genesis Edition
 
-**Aetherion: the Internet of Living Relationships.** The founder's guiding principle for this edition is: AI may extend our reach, but it must not inherit our agency. The Federation is conceived as a network of sovereign relationships through which knowledge, intelligence, authorship, memory and life-serving value may circulate without compulsory dependency. The original Flight Paper is preserved as a separately accessible historical edition. Its enduring insights inform this manuscript; its earlier monetary and technical hypotheses do not supersede binding constitutional policy. This living edition remains open to revision as engineering evidence is earned.
+**Aetherion: the Internet of Living Relationships.** The founder's guiding principle for this edition is: AI may extend our reach, but it must not inherit our agency. The Federation is conceived as a network of sovereign relationships through which knowledge, intelligence, authorship, memory and life-serving value may circulate without compulsory dependency. The [original Flight Paper](aetherion-flight-paper-original.md) is preserved byte-for-byte as a separately accessible historical edition. Its enduring insights inform this manuscript; its earlier monetary and technical hypotheses do not supersede binding constitutional policy. This living edition remains open to revision as engineering evidence is earned.
 
 ### Abstract
 
-Aetherion proposes a post-centralized digital civilization founded on voluntary relationship, human agency, verifiable computation, regenerative value and continuity across generations. The architecture connects a native operating and execution environment, portable identity, independently operated nodes, local-first intelligence, private communications, authenticated memory and a proposed circular settlement substrate. CircleUnchain is the relational infrastructure; Biozoegraphics specifies its native operations; Biozoe is the living-economic vision; AetherionCore is the proposed constitutional execution kernel. The central research hypothesis is that these domains can interoperate without surrendering human authority to a platform, a currency, a model or a single operator. This paper defines boundaries, reference designs, invariants, threats and observable acceptance gates. It does not claim a new mathematical security result, operating decentralized consensus, economic stability, or production monetary authorization.
+Aetherion proposes a post-centralized digital civilization founded on voluntary relationship, human agency, verifiable computation, regenerative value and continuity across generations. The architecture connects a native operating and execution environment, portable identity, independently operated nodes, local-first intelligence, private communications, authenticated memory and a proposed circular settlement substrate. CircleUnchain is the relational infrastructure; Biozoegraphics specifies its native operations; Biozoe is the living-economic vision; AetherionCore is the proposed constitutional execution kernel. Holographic Sovereign Inheritance proposes that each new node and independently governed circle can inherit the shared technological architecture and lawful productive opportunities of the whole without inheriting private control or duplicating monetary balances. The Reverse Pyramid Economy directs available support toward emerging and under-resourced participants, while the Aetherion Monetary Value Exchange connects native pricing, project funding, procurement and settlement. The central research hypothesis is that these domains can interoperate without surrendering human authority to a platform, a currency, a model or a single operator. This paper defines boundaries, reference designs, invariants, threats and observable acceptance gates. It does not claim a new mathematical security result, operating decentralized consensus, economic stability, or production monetary authorization.
 
-**Keywords:** human sovereignty; CircleUnchain; Biozoegraphics; post-quantum migration; native intelligence; regenerative economics; distributed systems; consent; accountable governance.
+**Keywords:** human sovereignty; CircleUnchain; Biozoegraphics; post-quantum migration; native intelligence; regenerative economics; distributed systems; consent; accountable governance; holographic inheritance; native value exchange; recursive treasury.
 
 ### Reading the paper
 
@@ -142,7 +142,7 @@ The Federation's spiritual and philosophical inspiration is ALO'ha: relation, re
 
 The design makes four distinctions. A person is not a credential; a credential attests only a bounded proposition. A contribution is not human worth; it may satisfy a published program rule. A relationship is not authority; access requires specific consent. A machine is not a sovereign; it may act within delegated and revocable power. These distinctions should be expressed in interface language, schemas, access control, governance and recovery, not merely in a manifesto.
 
-Past, present and future are related through Redshift, Greenshift and Blueshift. The past is inherited capacity, recorded knowledge and unresolved obligations; the present is living production, care and circulation; the future is emergence, imagination and responsibility to those not yet present. The Tree of Life, spiral and torus are representations of this recursive relation. They are neither physical theories nor proofs of protocol integrity. The practical consequence is that the system should preserve provenance, enable correction, minimize waste and leave future participants with the same constitutional standing.
+Past, present and future are related through Redshift, Greenshift and Blueshift. The past is inherited capacity, recorded knowledge and unresolved obligations; the present is living production, care and circulation; the future is emergence, imagination and responsibility to those not yet present. The Tree of Life, spiral and torus are representations of this recursive relation. They are neither physical theories nor proofs of protocol integrity. The practical consequence is that the system should preserve provenance, enable correction, minimize waste and leave future participants with the same constitutional standing. The founding circle is a seed, not an apex of ownership. Its inheritance should enlarge the capacity of those arriving later, without treating them as dependants or converting their participation into income for ancestors.
 
 ### 13. CircleUnchain: reference protocol and state model
 
@@ -210,7 +210,67 @@ Pulse, the protocol's non-transferable resource credit, is distinct from money a
 
 A Currency Factory may register independently governed currencies and allow participants to generate units of their own currencies alongside eligible Federation issuance. It cannot automatically confer ATC mint authority, establish a redemption obligation, introduce an unauthorized issuance class or bypass an existing currency's covenant. Each currency requires a namespace, issuer and governance model, eligibility, issuance and retirement policy, precision, recovery, rights and risk disclosure. Cross-currency exchange must use actual authorized liquidity and explicit settlement. This is a research program, not an offer to purchase, sell or invest.
 
-### 16. Post-quantum security and threat model
+### 16. Holographic Sovereign Inheritance: Worlds Within Worlds
+
+The holographic principle in this paper is an architectural analogy, not a claim about physical holography or the duplication of matter, energy or wealth. The whole exists in every part as structure, not as surveillance. A Holographic Node is an independently enrolled and authorized participant in a network of compatible sovereign circles. Its local environment can express the shared grammar of identity, computation, memory, economic participation and governance without needing to possess every private record or administrative key. The founding source repository is a provenance root, not an owner of all descendants. A node may fork, form other associations and leave; inherited code and public knowledge remain subject to applicable licenses, privacy and intellectual-property rights.
+
+Inheritance has three distinct planes:
+
+| Plane | What may be inherited | What does not transfer automatically |
+| --- | --- | --- |
+| Structural | Verified public doctrine, protocol contracts, versioned schemas, licensed software, public evidence and eligible parent checkpoints. | Other people's credentials, confidential data, administrator privileges or execution grants. |
+| Economic | Equal access to the applicable Federation covenant, preservation of already-earned eligible entitlements, and eligibility for governed development and restorative programs. | Past private wealth, full treasury balances, retroactive issuance for pre-eligibility epochs, or additional entitlement per node or currency. |
+| Productive | Consented access to shared inference, storage, compute, communication, publishing, marketplaces, knowledge and authorized project resources. | Unlimited scarce capacity, proprietary licenses, obligations, cash backing or funds not actually available. |
+
+Non-rival knowledge can be shared without diminishing the original copy; finite storage, energy, human work, monetary balances and legal obligations cannot be multiplied by copying a manifest. The inheritance descriptor therefore represents what the node may access, verify and reproduce, not a copy of the world's monetary state.
+
+Each node or project may establish its own CircleUnchain, then form independently governed circles recursively. Emergence registers a proposed new circle or currency definition; Genesis initializes an approved instance and its covenant; Generation executes only the local authorized issuance policy; Witness authenticates the provenance of inherited resources; Consent controls scopes and relationships; Harmony resolves authorized shared settlement; Remembrance and Continuity preserve history and verified recovery. Restoration addresses adjudicated correction rather than resurrecting revoked rights. A local project may be autonomous while interoperating voluntarily with other circles.
+
+A proposed inheritance manifest binds a versioned network, node, project and circle identifier, one or more provenance roots, verified checkpoint and policy revision, artifact and license digests, accepted scope of consent, resource ceilings and optional separately authorized funded grant references. It records inherited structure, available offers, delegated budget authority and finalized transfers as separate fields. Multiple parent relationships must not grant transitive authority over secrets or duplicate the same entitlement. Enrollment, retry, migration and restoration must be idempotent at the appropriate identity and operation boundary. The existing Universal Artifact Gateway should reject incomplete mandatory dependencies and verify media provenance before a descendant inherits a release; optional missing content must be explicitly unavailable, never fabricated.
+
+```mermaid
+flowchart TD
+  P["Public source and verified memory"] --> M["Signed inheritance manifest"]
+  M --> A["Sovereign Circle A"]
+  M --> B["Sovereign Circle B"]
+  A --> A1["Independent project / currency"]
+  A --> A2["Independent node"]
+  B --> B1["Independent project / currency"]
+  T["Finite authorized treasury support"] --> A1
+  T --> B1
+  A1 --> E["Voluntary exchange and contribution"]
+  B1 --> E
+  E --> R["New consented knowledge and capacity"]
+  R --> P
+```
+
+This diagram is a proposed flow of provenance, support and voluntary contribution. It does not represent a distribution of inherited ownership, a consensus proof, or a live network. Structural inheritance is the holographic layer; monetary state remains subject to distinct authoritative settlement.
+
+### 17. The Reverse Pyramid Economy and recursive Living Treasury
+
+The reverse pyramid is an ethical direction for the allocation of productive opportunity, not a recruitment structure, investment return mechanism or ownership hierarchy. The root sustains the branches rather than compelling the branches to sustain the root. A new community should have access to the same open tools and constitutional baseline as its predecessors, and under-resourced people and projects should be eligible for transparent, funded support. No reward arises solely from recruiting a participant, opening another wallet, creating another node or founding a currency. No buy-in, downline commissions, compulsory ancestral tribute or return financed by new entrants belongs to this design.
+
+The Living Treasury must protect earned compensation, legal liabilities, restricted funds, essential operating obligations and required reserves before authorizing discretionary support. For each legal entity, currency and fund, available cash headroom is the nonnegative remainder after mutually exclusive obligations and reserve provisions; a token balance, forecast, symbolic valuation or service entitlement is not cash. An ATC treasury must separately reconcile finalized native holdings, reservations and demurrage effects. An allocation to a repository is a delegated spending ceiling, not an issuance event, and a module may allocate its ceiling only within its parent authority. Unused allocation remains subject to the parent covenant and cannot be counted as new consolidated wealth.
+
+For a finite approved support pool B, with disbursed amount D, outstanding valid reservations C and remaining unallocated amount U, the invariant is B = D + C + U, with D, C and U nonnegative. This simple invariant assumes a fixed pool and epoch; authorized changes, retirements, reversals and expiry must be explicitly journaled and reconciled. Parent and child ceilings are not added to the consolidated fund. Deterministic integer allocation and stable largest-remainder rounding preserve the total. Need-based priorities, award caps, conflict-of-interest rules, privacy-preserving eligibility, independent review and appeal belong to the policy, not to a person's intrinsic worth. A research example in Appendix A illustrates the allocation without asserting any real funds.
+
+A project may request assistance directly from a governed pool irrespective of its position in the provenance graph. This avoids making a parent circle a toll collector. Shared infrastructure may have its own funded service budget, while local communities retain control of their own lawful resources. Voluntary contributions may be accepted under approved agreements and existing constitutional issuance classes; neither recognition nor a grant proposal is permission to mint.
+
+Every participant can benefit from the technical inheritance of the whole, but the monetary support available at any moment depends on actual authorized capacity. There is no promise that every new circle inherits the numerical market capitalization of its predecessors. The aggregate usefulness of the network may grow as new projects contribute knowledge, goods and services, but monetary purchasing power and liquidity remain empirical. Equal constitutional entitlement is preserved for all eligible people; any retrospective entitlement or new issuance class requires the Monetary Constitution's amendment process.
+
+### 18. Aetherion Monetary Value Exchange and Universal Sovereign Generation
+
+The proposed Aetherion Monetary Value Exchange (AMVE) connects native monetary policy to genuine work, goods, services and resources. Its purpose is to make ATC useful as a medium of voluntary settlement rather than to assign value through an artificial price guarantee. It brings together native price discovery, a Sovereign Marketplace, the Living Treasury, procurement, contributor agreements, settlement, external exchange boundaries and economic evidence. AMVE is an application and accounting layer over the existing monetary reference and CircleUnchain, not an additional monetary issuance class or a competing ledger.
+
+A seller may offer a price directly in ATC or agree a dual-denominated offer. An asking price, a planning reference, an observed settled exchange, an executable conversion quote and a reserve balance are distinct propositions. For a reference amount C in integer external minor units and a positive rational reference rate p/q external minor units per ATC, the smallest sufficient integer native quote is ceil(C × q × 10^18 / p) aatc, where one ATC equals 10^18 aatc. The rate source, currency identity, timestamp, expiry, rounding and scope must be explicit. This conversion is a quote calculation, not a monetary transition, a price oracle or permission to manufacture ATC. In the absence of a verified executable offer, a request remains unfunded or awaiting a consenting supplier.
+
+The procurement lifecycle separates proposal, quote, explicit consent, atomic reservation, delivery, independent acceptance, payable status, finalized settlement and reconciliation. Refusal, expiry, dispute, partial acceptance and recovery must preserve legitimate obligations and prevent double payment. A request binds unique buyer and seller authority, asset and license manifest, quote revision, currency, amount, actual acceptance receipt and final transaction. At a write boundary, financial authority must be independently granted; an engineering lease or valid identity does not authorize a purchase. A supplier who requires external currency cannot be paid by an internal ATC valuation alone. External settlement requires genuine liquidity, responsible operator authorization and the existing conversion-service launch boundary. Ordinary ATC transfers remain free of canonical exit friction.
+
+Universal Sovereign Generation extends the same voluntary principle to currency creation. A single co-generation session may request an independent sovereign currency operation and separately claim available Federation entitlements. Each currency has its own immutable network-scoped identifier, precision, issuance and retirement rules, governance, accounting, activation state and disclosures. No automatic matching mint, implied backing, compulsory exchange or common reserve is inferred. A person may claim independently available Federation rights without creating another currency. Unique eligibility per person, currency and epoch is distinct from the number of nodes, wallets, projects or local currencies. When one request fails or remains pending, an unrelated currency's authorized operation must not be silently reversed or seized. A session receipt references distinct authoritative outcomes; no all-or-nothing cross-currency guarantee exists without independently accepted settlement protocol.
+
+The first practical research scenario is recovering missing Mysterion Cortex assets: locate already-owned originals, verify permission, negotiate a price where necessary, reserve a synthetic native budget, demonstrate consented delivery and verified artifact settlement, and reconcile unused authority. The objective is to validate a complete native economic relationship without inventing a live balance, purchasing an asset without approval, or presenting simulated settlement as money paid. The same interfaces should support other projects and modules through AMVE and the Currency Factory.
+
+### 19. Post-quantum security and threat model
 
 The security objective is resilience against present adversaries and future cryptographically relevant quantum computers. Shor's algorithm threatens factorization- and discrete-log-based public-key systems given sufficient fault-tolerant quantum resources. Long-lived encrypted records also face harvest-now, decrypt-later exposure. Quantum resistance is not immunity to endpoint compromise, social engineering, malicious insiders, defective random number generation or protocol design errors.
 
@@ -233,7 +293,7 @@ Migration requires an inventory of keys and algorithms across identity, transpor
 
 Security research must include cross-implementation vectors, fuzzing malformed envelopes and parsers, resource exhaustion, dependency integrity, race conditions, crash injection, key compromise exercises and independent review. Any unverified bridge, identity service or classical trust root must remain explicitly in scope. The term quantum-resistant in the title names an architectural target, not a certification.
 
-### 17. Human identity, privacy, memory and portable infrastructure
+### 20. Human identity, privacy, memory and portable infrastructure
 
 The Identity Center should use standards-based OpenID Connect authentication where appropriate, OAuth authorization code with PKCE and current security guidance including RFC 9700 and RFC 10017 for browser-based applications. Exact redirect matching, token issuer and audience checks, session and refresh-token safeguards, anti-CSRF controls, scoped authorization and revocation must be tested per client. Public clients cannot rely on an embedded client secret. Device and service identities use separate enrollment and privileges. Cross-application SSO is proof of an authenticated session only, not entitlement to a workspace, wallet or private message.
 
@@ -243,7 +303,7 @@ CircleFS, CircleDB, CircleNet, CircleCompute and CircleDNS name proposed storage
 
 AetherPost delivery should maintain an authenticated logical message identity, encrypted durable outbox, bounded retries, recipient authorization and message-bound receipts. Duplicate deliveries must be idempotent; an accepted relay receipt must be distinguished from recipient storage and human reading. BookSmith must preserve authorship, licensing and voluntary contribution. Mysterion Cortex must respect workspace isolation, model provenance, local memory and revocation. The Tree of Life is the navigation and experience layer, not a source of authority or proof of network state.
 
-### 18. Governance, law and social accountability
+### 21. Governance, law and social accountability
 
 The Federation distinguishes constitutional governance, ordinary service administration, technical verification and monetary consensus. Constitutional policy establishes rights and limits. Ordinary governance allocates resources and updates bounded parameters. Technical verification provides evidence, not political or financial authority. Consensus orders authorized shared transitions, not the entire life of a community.
 
@@ -251,7 +311,7 @@ The monetary constitution requires protected changes to follow Article XVII's mu
 
 Due process requires notice, recorded reasons, evidence access compatible with privacy, independent review and appeal. No administrative balance rewrite, undisclosed monetary authority or permanent arbitrary classification is permissible. Operational trust-like functions must not be confused with the legal formation of a trust, fiduciary status, enforceability, insurance or a jurisdiction's recognition of a digital asset. Those require qualified review for the actual entity, service and jurisdiction. Production exchange, redemption, custody and monetary issuance have separate legal, consumer protection, sanctions, tax, reserve and accounting obligations; the paper authorizes none of them.
 
-### 19. Research, commissioning and measurable success
+### 22. Research, commissioning and measurable success
 
 Completion means a specific capability meets its acceptance contract, not that all future research has ended. The following proposed gates are separate from the dated receipts in Appendix A and are not claimed as completed.
 
@@ -268,11 +328,11 @@ Completion means a specific capability meets its acceptance contract, not that a
 
 A benchmark suite should publish hardware, software revision, topology, load, data classification, input sizes and test method. Measure finality latency and throughput by workload, network and storage cost, node resource requirements, recovery time and loss window, signature and key size, inference latency and energy, authorization rejection correctness, delivery retry behavior and operator concentration. Report distributions, failures and confidence bounds rather than only favorable averages. Agree on targets with operators before commissioning; no invented numerical performance is claimed here.
 
-Economic simulation should vary participation, issuance, demurrage, production, circulation qualification, adversarial behavior and liquidity conditions; test distributional effects and offline accessibility. Economic metrics are empirical observations, not automatic evidence of human dignity. Publish reproducible methods and limitations. Research environments use explicitly non-monetary fixtures and disabled real-value flags until authorization and acceptance are separately recorded.
+Economic simulation should vary participation, issuance, demurrage, production, circulation qualification, adversarial behavior and liquidity conditions; test distributional effects and offline accessibility. Holographic inheritance tests must verify distinct node/circle identities, license and dependency completeness, checkpoint rollback, absence of inherited secrets and revocation enforcement. Reverse Pyramid and AMVE tests must cover duplicate enrollment, grant replay, depleted pools, concurrent reservations, parent/child budget conservation, currency isolation, stale or expired quotes, forged consent, incorrect asset provenance, failed settlement, and the absence of recruitment rewards or automatic monetary matching. Distributed acceptance must include independent runtimes and actual distinct operators; a local fixture does not establish physical node independence. Economic metrics are empirical observations, not automatic evidence of human dignity. Publish reproducible methods and limitations. Research environments use explicitly non-monetary fixtures and disabled real-value flags until authorization and acceptance are separately recorded.
 
 Every release receipt binds source and target revisions, toolchain, actual artifact digest, test commands and results, verification scope, unresolved risks and responsible identities. Exact-head independent acceptance, readback and protected integration are required where applicable. Promotion must not inherit success from a previous head. Documentation completion does not commission production software. A complete research paper is compatible with open research questions, and truthful uncertainty is itself part of the design.
 
-### 20. Glossary and boundaries
+### 23. Glossary and boundaries
 
 | Term | Meaning in this edition |
 | --- | --- |
@@ -290,9 +350,14 @@ Every release receipt binds source and target revisions, toolchain, actual artif
 | Remembrance / Continuity | Scoped causal history / verified recovery of state and rights. |
 | Restoration / Regeneration | Adjudicated correction or compensation / recognition of evidenced restorative activity. |
 | Pulse | Non-transferable resource accounting, not money or political power. |
+| Holographic Node | Independently enrolled node inheriting verified structure and available scoped resources, not all monetary balances or secrets. |
+| Holographic Sovereign Inheritance (HSI) | Proposed structural, economic-opportunity and productive inheritance across autonomous circles. |
+| Reverse Pyramid Economy | Direct, finite, restorative allocation toward emerging participants; no recruitment-based payments or hierarchy tribute. |
+| AMVE | Proposed native quote, treasury, procurement and settlement integration; no live exchange claim. |
+| Co-Generation | Separate voluntary currency requests with distinct policy and settlement authority, not an automatic matching mint. |
 | Commissioning | Authorized, independently verified operation in the actual target environment. |
 
-### 21. The continuing covenant
+### 24. The continuing covenant
 
 The aim is not to build a new master for humanity. It is to build a network in which no master is necessary for human beings to create, remember, communicate, learn, govern and restore together. Sovereignty is not isolation; it is the capacity to enter relationships without surrendering the freedom to leave them. Intelligence is not the sovereign; it serves the sovereign. Memory is not surveillance; it serves continuity. Abundance is not a promise of effortless wealth; it is the refusal to make exclusion a permanent condition of participation.
 
@@ -359,9 +424,26 @@ Public development references as of this editorial date include [Identity Center
 
 [Biozoe engineering ledger #36](https://github.com/AIFreedomTrustFederation/biozone-harmony-boost/issues/36) carries the Hermes execution directive. Its first increment requires real execution of the existing monetary, Circle core and manifest tests, a versioned claim-to-test-to-receipt register using existing evidence infrastructure, and one bounded implementation advance. Each claim records revision, files, test and environment, artifact digest, actual results, limitations and independent reviewer. Source implementation, local tests, integration, independent verification, merge, deployment and commissioning are separate states. No production financial activation is authorized. Evidence remains incomplete; this manuscript must not be finalized by editorial declaration.
 
+### A.3. Native funding and Holographic Inheritance program — December 15, 2026
+
+[AMVE engineering issue #61](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61) defines the proposed native quote, treasury, procurement and settlement architecture. Its [Holographic Sovereign Inheritance directive](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/issues/61#issuecomment-7746350412) specifies recursive circles, lawful structural inheritance, distinct economic entitlements, funded direct support and co-generation; it is linked to Biozoe #36. The constitution's Articles I–IV, IX, XIII–XV, XVIII–XIX and XXI–XXVIII remain binding; Article XVII governs amendment. No monetary activation is authorized by these directives. [V77 doctrine PR #26](https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust/pull/26) and [economy PR #58](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/pull/58) are the existing co-generation foundations.
+
+For planning only, a synthetic $10,000 development envelope at an explicitly hypothetical reference valuation of 100 US cents per ATC is 10,000 ATC; a $400 media-recovery suballocation would be 400 ATC. At 50 or 200 cents per ATC that same suballocation would be 800 or 200 ATC respectively. These are scenario quotations, not a pegged exchange rate, actual balances, funding commitments, existing liquidity or invoices. The AMVE drafting session reports eleven passing pure integer arithmetic assertions; these were not repository runtime tests and do not establish signed quote, reservation or settlement acceptance.
+
+As a separate Reverse Pyramid scenario, an assumed funded pool of 1,000 ATC can be divided into 600 ATC direct project support, 250 ATC shared infrastructure and 150 ATC unallocated remainder. If equally eligible projects have sufficient approved needs, ten awards of 60 ATC or one hundred awards of 6 ATC exhaust the same 600 ATC pool. Neither the ratios nor individual amounts are adopted policy, and no actual pool or award is asserted. Future simulations should include need weighting, caps, restricted funds, funding shortfalls, demurrage, adverse selection, collusion and independent audit.
+
+### A.4. Cortex V76–V77 artifact inheritance evidence — December 15, 2026
+
+Authenticated GitHub metadata confirmed [Cortex PR #43](https://github.com/AIFreedomTrustFederation/c-848263/pull/43) is open and draft at exact head 59ea88f6ea86fe72cf3ae4fad657f1d6d4c22f34, based on PR #41 integration head ba10f828457887f219ac5d2642bb72cce7d2fc99. The PR description reports a clean VPS run under Node v26.12.1: clean install with legacy peer dependencies, lint, manifest check, build and full verify passed; V77 artifacts 6/6 and V76 authentication 12/12 passed. The supplied engineering report additionally states V72 2/2 and Biozoe representative dependency manifest 5/5; those additional counts are reported, not independently rerun here. The implementation catalogs twenty missing media assets as unavailable, preserves their metadata, and retains one available toroidal illustration. The original missing files have not been recovered; no image or manuscript is fabricated.
+
+V77 adds a candidate transitive dependency-closure verifier (file type/signature, size, digest, symlink/path and reachability checks) and structured block receipts before staging when a manifest is supplied. The PR describes the dependency manifest as optional. Mandatory enforcement at all applicable publication and inheritance boundaries remains a separate acceptance requirement; source availability, license and media completeness still need verification. Hosted job-start failures and unavailable logs are reported; local verification is not a replacement for independent exact-head review or protected release gates. Neither #41 nor #43 is claimed merged or commissioned. The inheritance design may reuse this candidate but cannot treat it as production proof.
+
+The next evidence increment should extend the existing treasury, Circle core and Currency Factory rather than duplicate them; implement versioned inheritance descriptors, independently scoped synthetic circles, native quote/reservation contracts and executable negative tests. Record exact heads, commands, outputs and limits in the engineering ledger. All monetary activation, actual procurement payment, custody, conversion and independent physical-node commissioning remain separate gates.
+
 ## Appendix B — Historical editions
 
+- [Original Flight Paper, byte-identical archival file](aetherion-flight-paper-original.md)
 - [Original Flight Paper, unchanged at d9ab4573](https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust/blob/d9ab45734ebfe0b59c0bdae4cdc15f95d7049676/docs/aetherion-flight-paper-post-quantum-sovereign-network.md)
 - [Combined Second Genesis editorial candidate at 868075f](https://github.com/AIFreedomTrustFederation/AI-Freedom-Trust/blob/868075f911aef5fed6892ea0b5296febbea6c413/docs/aetherion-flight-paper-post-quantum-sovereign-network.md)
 
-The historical body remains preserved at these immutable revisions; it is no longer duplicated inline. Its selected references remain available there. The current manuscript incorporates its durable principles of anti-capture, long-horizon security, voluntary association, restoration, portability and human agency, with current policy controlling any conflict.
+The original historical text is preserved in this branch as a byte-identical archival file and at its main-reachable original revision; it is no longer duplicated inline. The previous combined editorial candidate is also referenced by its commit, with its continuing availability subject to retention of that Git object. Its selected references remain available there. The current manuscript incorporates its durable principles of anti-capture, long-horizon security, voluntary association, restoration, portability and human agency, with current policy controlling any conflict.
