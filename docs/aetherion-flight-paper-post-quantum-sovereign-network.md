@@ -4,13 +4,23 @@ The Quantum-Resistant Sovereign Network for a Post-Centralized Digital Civilizat
 
 Draft type: Flight Paper
 
-Status: Living edition — December 15, 2026 editorial candidate; architectural direction and dated evidence, not production certification.
+Status: Second Genesis Edition — complete editorial review candidate, December 15, 2026. Proposed architecture and dated engineering evidence; not a ratified amendment or production certification.
 
 AI Freedom Trust Federation
 
-## Living edition — December 15, 2026 (proposed revision)
+## Living edition — Second Genesis Edition
 
-**Aetherion: the Internet of Living Relationships.** AI may extend our reach, but it must not inherit our agency. The Federation is conceived as a network of sovereign relationships through which knowledge, intelligence, authorship, memory and life-serving value may circulate without compulsory dependency. The original flight paper below is retained as a historical architectural foundation, not a statement of present deployment. Where its terminology or technical assumptions differ, the following proposed direction governs this editorial revision; binding constitutional and monetary policy remains unchanged.
+**Aetherion: the Internet of Living Relationships.** The founder's guiding principle for this edition is: AI may extend our reach, but it must not inherit our agency. The Federation is conceived as a network of sovereign relationships through which knowledge, intelligence, authorship, memory and life-serving value may circulate without compulsory dependency. The original flight paper below is retained as a historical architectural foundation, not a statement of present deployment. Where its terminology or technical assumptions differ, the following proposed direction governs this editorial revision; binding constitutional and monetary policy remains unchanged.
+
+### Abstract
+
+Aetherion proposes a post-centralized digital civilization founded on voluntary relationship, human agency, verifiable computation, regenerative value and continuity across generations. The architecture connects a native operating and execution environment, portable identity, independently operated nodes, local-first intelligence, private communications, authenticated memory and a proposed circular settlement substrate. CircleUnchain is the relational infrastructure; Biozoegraphics specifies its native operations; Biozoe is the living-economic vision; AetherionCore is the proposed constitutional execution kernel. The central research hypothesis is that these domains can interoperate without surrendering human authority to a platform, a currency, a model or a single operator. This paper defines boundaries, reference designs, invariants, threats and observable acceptance gates. It does not claim a new mathematical security result, operating decentralized consensus, economic stability, or production monetary authorization.
+
+**Keywords:** human sovereignty; CircleUnchain; Biozoegraphics; post-quantum migration; native intelligence; regenerative economics; distributed systems; consent; accountable governance.
+
+### Reading the paper
+
+The living edition is the current editorial synthesis. Its proposals are subordinate to ratified constitutional and monetary rules. The original manifesto follows as a historical appendix, preserved verbatim in substance, including earlier blockchain, staking and monetary hypotheses that are not current implementation authority. The Git history retains the original complete edition. Words such as *must* describe a proposed design or acceptance requirement unless explicitly attributed to adopted policy. A dated receipt is evidence of the reported scope at its named revision, not perpetual proof.
 
 ### 1. Constitutional roots and the living architecture
 
@@ -20,18 +30,18 @@ AetherionCore is the proposed constitutional execution kernel, not a required So
 
 | Native | Bounded responsibility |
 | --- | --- |
-| Genesis | Establish identity, circle or currency under a versioned covenant. |
-| Generation | Create units only under explicit monetary authority and bounded issuance rules. |
+| Genesis | Establish an identity, circle or currency under a versioned covenant; identity is not inferred from device ownership. |
+| Generation | Create authorized monetary units; distinguish universal entitlement from budgeted issuance. |
 | Witness | Authenticate evidence and provenance without equating a signature with truth. |
 | Remembrance | Preserve scoped causal memory and correction references. |
 | Consent | Grant, constrain, expire and revoke purpose-specific authority. |
 | Harmony | Reconcile conflicts under independently authorized validation. |
 | Circulation | Settle consented transfers with supply conservation. |
 | Regeneration | Recognize evidenced restorative work under governed budgets. |
-| Restoration | Correct errors through due process without silent historical rewriting. |
-| Reflection | Publish only authorized, minimized projections. |
+| Restoration | Correct or compensate errors through due process without silently rewriting history. |
+| Reflection | Publish authorized, minimized projections across circles. |
 | Emergence | Register new circles, currencies and covenants without escalating authority. |
-| Continuity | Recover verified checkpoints and rotate keys without reviving revoked rights. |
+| Continuity | Recover verified checkpoints, rotate keys and preserve rights across devices and generations, without reviving revoked rights. |
 
 These Natives are not invented replacements for established authentication, encryption or integrity primitives. Genesis establishes the initial identity and covenant boundary; Emergence derives or registers a new independent circle or covenant through an already authorized relationship, without inheriting unrestricted rights. Restoration authorizes a compensating correction or remedy; Continuity reconstructs verified state and rotates credentials without changing the rights or balances thereby recovered. These editorial distinctions require versioned contracts and cross-runtime conformance before they become normative implementation rules. The original references to stake-weighted governance are historical possibilities, not authority to override equal validator power or the current monetary constitution. Native consensus must specify fault assumptions, quorum, partition behavior, equivocation evidence, durable finality and recovery; no production readiness is claimed.
 
@@ -53,7 +63,7 @@ Continue standards-based post-quantum migration research using ML-KEM, ML-DSA an
 
 ### 6. Implementation generations
 
-Genesis (native kernel and persistent memory); Awakening (deterministic operations and interpreter); Emergence (identity and independent nodes); Circulation (policy parity and Currency Factory); Regeneration (living treasury and restoration); Integration (native applications and shared identity); Independence (portable packages, storage, networking and compute); Civilization (voluntary interoperable living economies). Each generation requires bounded implementation, negative tests, independent review and protected integration. The development horizon includes CircleFS, CircleNet, CircleDB, CircleCompute, CircleDNS, BiozoePKG, CircleWorld, CircleOS, CircleLab and CircleCommons, as research concepts rather than released products.
+Genesis (native kernel and persistent memory); Awakening (instruction set and interpreter); Emergence (identity and independent nodes); Circulation (monetary policy parity and Currency Factory); Regeneration (Redshift and Living Treasury); Integration (native Federation applications); Independence (resilient packages, storage, networking and compute); Civilization (voluntary interoperable living economies). Each generation requires bounded implementation, negative tests, independent review and protected integration. The development horizon includes CircleFS, CircleNet, CircleDB, CircleCompute, CircleDNS, BiozoePKG, CircleWorld, CircleOS, CircleLab and CircleCommons, as research concepts rather than released products.
 
 ### 7. Sovereignty as an executable architecture
 
@@ -111,13 +121,160 @@ The following records are dated engineering evidence, not a declaration that all
 
 The next engineering gates are native integration rather than duplicating foundations: complete trusted caller and store authorization, transaction-wide locking and replay/revocation enforcement, wire lifecycle events into durable outboxes, integrate Aetherion intelligence into Monolithic0de, commission authenticated nodes with distributed fencing and recovery, complete cross-application identity and mail, exercise provider-loss and restoration drills, and establish independently verified source-to-production evidence. Native CircleUnchain consensus, Biozoegraphic interoperability and monetary commissioning require their own explicit conformance, security and authorization gates.
 
-### 13. The continuing covenant
+### 13. Constitutional philosophy: relationship without domination
+
+The Federation's spiritual and philosophical inspiration is ALO'ha: relation, reciprocity, remembrance and return. This inspiration invites participation but cannot be imposed as a test of identity, conscience, eligibility or worth. Human beings are ends rather than instruments of the network. The architecture must remain accessible to people who reject its metaphysics or choose to leave it. Local sovereignty means a person or community may retain independent governance, data and resources while entering voluntary associations. It does not mean exemption from applicable law, nor authority to override another person's rights.
+
+The design makes four distinctions. A person is not a credential; a credential attests only a bounded proposition. A contribution is not human worth; it may satisfy a published program rule. A relationship is not authority; access requires specific consent. A machine is not a sovereign; it may act within delegated and revocable power. These distinctions should be expressed in interface language, schemas, access control, governance and recovery, not merely in a manifesto.
+
+Past, present and future are related through Redshift, Greenshift and Blueshift. The past is inherited capacity, recorded knowledge and unresolved obligations; the present is living production, care and circulation; the future is emergence, imagination and responsibility to those not yet present. The Tree of Life, spiral and torus are representations of this recursive relation. They are neither physical theories nor proofs of protocol integrity. The practical consequence is that the system should preserve provenance, enable correction, minimize waste and leave future participants with the same constitutional standing.
+
+### 14. CircleUnchain: reference protocol and state model
+
+CircleUnchain is distinguished from a linear global block ledger by its proposed first-class circles, scoped relationships, causal event histories and explicitly governed circulation. This is an architectural distinction, not a claim that existing distributed systems cannot express graphs, local autonomy or regenerative policy. CircleUnchain still requires deterministic agreement wherever conflicting operations affect shared rights or value. Causal history by itself does not solve double spending, Sybil resistance, Byzantine agreement or distributed availability.
+
+A circle is identified by a stable namespace and a versioned covenant. Its state contains membership and authority references, policy revision, commitments to causal history, and any application-specific records or economic positions. A nested circle maintains its own boundary; association to a parent establishes neither automatic key inheritance nor access to its private state. Each transition refers to the applicable prior state or authorized causal parents. Independent non-conflicting transitions may be merged under explicitly deterministic rules; incompatible monetary or exclusive-ownership transitions must remain unresolved until authoritative settlement. A disconnected client may create a local draft, never invent finality.
+
+A proposed interoperable event envelope includes schema version, network and circle identifiers, event identifier, Native name, author principal and key identifier, covenant revision, causal parents, authorization reference, replay nonce or sequence, typed payload or payload commitment, algorithm suite, and signature or proof. Where appropriate it also binds an expiry, intended audience and affected asset. The signed representation excludes the signature itself and binds an unambiguous domain separator. Canonical encoding, integer bounds, ordering, Unicode handling, duplicate-field rejection and version negotiation must be specified by the protocol. RFC 8785 provides one candidate JSON canonicalization method; exact bytes, number representation and vectors must be agreed before interoperability claims.
+
+An operation is accepted only when identity and purpose are bound, schema and limits are valid, signatures or proofs verify under active keys, consent and covenant revision permit the effect, replay checks succeed, preconditions hold and the resulting state satisfies constitutional invariants. The execution function maps an authorized state and operation to a new state or a deterministic rejection. Failed transitions have no protected-state effect. Clocks, randomness, external data and model output must enter as explicit, validated inputs when relevant, not hidden sources of nondeterminism. Error classes distinguish malformed, denied, conflict, unavailable and pending states.
+
+BiozoeScript and BiozoeVM are research proposals for expressing and executing these contracts. The interpreter should be deterministic, sandboxed, bounded in memory and computation, versioned, and incapable of accessing ambient secrets or making unapproved network calls. External facts arrive through scoped Witness evidence, not an unrestricted oracle. Reference interpreters and independent implementations must agree on canonical test vectors, including rejected operations and state commitments. A language name does not constitute a working virtual machine.
+
+### 15. Harmony, finality and distributed stewardship
+
+The monetary constitution targets equal voting power for independently authorized active validators, not token-weighted control. Validator admission, removal and rotation require an explicit governance process, proofs of key control, independent operators, recorded conflicts of interest and a versioned membership epoch. An engineering validator, infrastructure operator, governance delegate and monetary consensus validator are different roles; a person's participation in one does not automatically confer another.
+
+A candidate consensus profile for research is authenticated Byzantine fault tolerant agreement with n = 3f + 1 equal-weight validators and a quorum of 2f + 1 under the relevant partial-synchrony, key-security and protocol assumptions. Two such quorums intersect in at least f + 1 validators. This arithmetic is not a consensus algorithm or a safety proof: the actual protocol must specify locking, view change, evidence, durable vote state, leader behavior, checkpointing and safe membership transitions. With a different membership size, derive the threshold from the selected protocol rather than copy the formula. Liveness may stop during an extended partition; safety must not be sacrificed to fabricate availability. Local work can remain pending and non-economic services may continue under their own rules.
+
+Witness authenticates evidence; Harmony resolves agreement under the selected protocol; Remembrance records causal and finalized references; Circulation settles authorized value; Restoration applies a new adjudicated correction rather than secretly editing finalized history. A finality certificate binds the network, membership epoch, state or event digest and required quorum signatures. Replicas must recover consistently after restart and reject equivocation, stale epochs, duplicated votes, invalid certificates and conflicting finality. Reconfiguration requires explicit joint or otherwise protocol-proven transition rules.
+
+Neither Harmony nor consensus certifies that an ecological, historical, medical or commercial assertion is factually true. Such claims require appropriate evidence, contestability and accountable attesters. The protocol should measure concentration of operators, clients, infrastructure and governance participation rather than assume decentralization from a node count.
+
+### 16. Monetary specification: abundance under constitutional discipline
+
+The pinned Aetherion Monetary Constitution contains twenty-eight articles and is the controlling monetary reference for ATC. The following summary is not a new monetary constitution. Biozoe is the broader economic vision; Biozoe Coin is a proposed distinct currency; AetherCoin (ATC) has its own existing constitutional policy. Neither a published doctrine nor the successful execution of an isolated test creates a live monetary entitlement.
+
+| Issuance class | Constitutional constraint |
+| --- | --- |
+| Universal | Equal baseline entitlement per eligible unique person and eligible epoch, independent of wealth, device ownership, creed, arrival date and connectivity. |
+| Contribution | Evidenced contribution under a governed epoch-bounded program budget. |
+| Regenerative | Evidenced ecological or social restoration under a governed epoch-bounded budget. |
+| Stewardship | Evidenced network or public infrastructure service under a governed epoch-bounded budget. |
+| Circulation | Qualified finalized transfers between distinct eligible principals, unique receipts and a bounded network-wide epoch pool. |
+
+Production genesis must have no founder, investor, team, adviser, private-sale or hidden treasury allocation. No terminal supply cap means new issuance may continue under valid rules, not that balances or reserves are infinite. For a finite state, the supply accounting invariant is circulating supply = cumulative authorized issuance − cumulative retirement. Transfers conserve supply; budget authorization is not issuance; an unused budget is not a balance. Every unit and external quote is accounted for in defined integer base units with explicit bounds and rounding. Tests must reject overflow, negative values, replayed evidence, duplicate universal claims and unauthorized budget resets.
+
+Entitlement accrues during eligible epochs even when a person is offline. Historical demurrage is accounted for when delayed entitlements settle, so delay creates neither an advantage nor a penalty relative to on-time issuance. Demurrage, if activated, retires value according to a published deterministic parameter, not a concealed redistribution to privileged operators. Calibration must consider legitimate saving, actual purchasing power, adoption and accessibility. No numeric rate is adopted by this paper.
+
+Circulation issuance rewards useful economic flow only within its authorized pool. Self-transfers, duplicate receipts and direct wash round trips cannot produce repeated rewards; diminishing weights, netting and per-person limits are proposed protections subject to testing. No anti-wash method proves intent perfectly. AI may flag patterns for review but may not independently issue, confiscate or erase rights. Privacy-preserving uniqueness remains an unresolved trust and inclusion problem: credential issuers, appeal, duplicate resistance, recovery, coercion and exclusion risks must be measured.
+
+The Restorative Waterfall is a proposed program-allocation principle, not a superior baseline monetary class. Support for excluded communities may be prioritized within governed, budgeted programs using lawful, minimal, contestable evidence of need or restoration. Historical extraction is neither automatic proof of a debt nor a reason to multiply or diminish the universal entitlement. No person should have to disclose private suffering publicly to participate. Redshift research may recognize consented preservation and restorative contribution without conditioning eligibility on ancestry, genetics or belief.
+
+The constitution distinguishes ordinary transfer freedom from canonical exchange. External entry cannot create an unrestricted mint; a canonical conversion service may disclose bounded exit friction below one hundred percent, a reference value distinct from proceeds, a clear delay schedule and retirement treatment. For reference amount R in integer external base units and friction f_ppm, net_exit_proceeds = floor(R × (1,000,000 − f_ppm) / 1,000,000); reserve_retention = R − net_exit_proceeds. The applicable ceiling, maturity and stress rules require authorized policy. Retirement tied to a canonical exit must follow accepted external settlement, not silently destroy value on failure. No exit quote proves market price, backing or purchasing power.
+
+Pulse, the protocol's non-transferable resource credit, is distinct from money and voting power. Finite compute, energy, bandwidth, housing, food and ecological capacity require real provisioning. Living Treasury and CircleCommons should separately account for real assets, liabilities, reserves, available capacity, monetary balances and program commitments, with reconciliation and lawful accounting. Monetary innovation cannot manufacture scarce physical resources or guarantee investment returns.
+
+A Currency Factory may register independently governed currencies and allow participants to generate units of their own currencies alongside eligible Federation issuance. It cannot automatically confer ATC mint authority, establish a redemption obligation, introduce an unauthorized issuance class or bypass an existing currency's covenant. Each currency requires a namespace, issuer and governance model, eligibility, issuance and retirement policy, precision, recovery, rights and risk disclosure. Cross-currency exchange must use actual authorized liquidity and explicit settlement. This is a research program, not an offer to purchase, sell or invest.
+
+### 17. Post-quantum security and threat model
+
+The security objective is resilience against present adversaries and future cryptographically relevant quantum computers. Shor's algorithm threatens factorization- and discrete-log-based public-key systems given sufficient fault-tolerant quantum resources. Long-lived encrypted records also face harvest-now, decrypt-later exposure. Quantum resistance is not immunity to endpoint compromise, social engineering, malicious insiders, defective random number generation or protocol design errors.
+
+NIST FIPS 203 (ML-KEM) is a key establishment standard; FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) are signature standards. They are not interchangeable. Use reviewed, standards-aligned implementations, authenticated handshakes, key derivation and authenticated encryption; do not invent a new security algorithm under the name Biozoegraphics. Application-level Natives call replaceable, auditable security interfaces. Hybrid transition suites must bind algorithm negotiation and context and resist downgrade; their composition requires independent review. Classical ECDSA evidence and existing web authentication do not become post-quantum merely because they coexist with a quantum migration plan.
+
+Migration requires an inventory of keys and algorithms across identity, transport, storage, package signatures, receipts, consensus certificates, privacy proofs, recovery and external adapters. Classify data lifetime and exposure, prioritize high-risk surfaces, test compatibility and resource costs, rotate credentials, preserve verification of historical records, revoke compromised suites and rehearse migration without authority loss. A new signature does not retroactively prove an old record was authentic. Avoid permanent dependence on a single algorithm or library. Confidentiality claims for privacy proofs must be evaluated separately from signature claims.
+
+| Threat or failure | Design response and acceptance test |
+| --- | --- |
+| Stolen key or session | Scoped credentials, rotation, revocation, recovery and rejection of stale authorizations. |
+| Quantum-vulnerable dependency | Inventory, staged reviewed migration, downgrade-negative vectors and documented remaining exposure. |
+| Malicious validator or Sybil enrollment | Independent admission, equal authorized power, equivocation evidence, quorum tests and transparent appeals. |
+| Partition, eclipse or unavailable replica | Diverse authenticated peers, safe pending mode, partition and restart drills, verified checkpoint recovery. |
+| Compromised AI or prompt injection | Treat model output and repository content as untrusted data; explicit scope, isolated execution, negative authorization tests. |
+| Package tampering or stale grant | Canonical manifests, digest and revision binding, replay/fencing enforcement, independent exact-head readback. |
+| Data leakage or coercion | Least privilege, minimized projections, encrypted storage, consent withdrawal and erasure drills. |
+| False contribution, monetary wash or reserve misstatement | Independent evidence, finite budgets, accounting reconciliation, appeal and adversarial simulations. |
+| Provider or operator capture | Portable state, independent infrastructure, disclosed concentration, verified failover and exit. |
+| Governance abuse | Public process, limited emergency powers, independent review, time limits and meaningful remedies. |
+
+Security research must include cross-implementation vectors, fuzzing malformed envelopes and parsers, resource exhaustion, dependency integrity, race conditions, crash injection, key compromise exercises and independent review. Any unverified bridge, identity service or classical trust root must remain explicitly in scope. The term quantum-resistant in the title names an architectural target, not a certification.
+
+### 18. Human identity, privacy, memory and portable infrastructure
+
+The Identity Center should use standards-based OpenID Connect authentication where appropriate, OAuth authorization code with PKCE and current security guidance including RFC 9700 and RFC 10017 for browser-based applications. Exact redirect matching, token issuer and audience checks, session and refresh-token safeguards, anti-CSRF controls, scoped authorization and revocation must be tested per client. Public clients cannot rely on an embedded client secret. Device and service identities use separate enrollment and privileges. Cross-application SSO is proof of an authenticated session only, not entitlement to a workspace, wallet or private message.
+
+A user must be able to inspect delegated permissions, terminate sessions, recover with approved mechanisms, export their data in interoperable formats and request deletion where appropriate. Recovery must not restore revoked keys or consent. Public commitments may persist, but private content should not be placed irreversibly in public records; content hashes of predictable private facts can themselves disclose information. Encrypt personal data before distribution, control key access, minimize metadata and define retention for replicas and backups. Deletion claims require actual checks and honest limitations, including lawful retention and copies outside the service's control.
+
+CircleFS, CircleDB, CircleNet, CircleCompute and CircleDNS name proposed storage, causal persistence, networking, compute and discovery capabilities. Content-addressing provides integrity and location independence, not availability: data needs independent replication, authenticated retrieval, repair, resource budgets and defined retention. Compute requires admission, isolation, workload identity, explicit data use and resource constraints. Discovery requires authentic endpoints, rotation and revocation, not merely a name. Mobile nodes need bandwidth, battery, storage and availability constraints. A provider-independent control plane must remain recoverable even when one commercial provider or domain becomes unavailable.
+
+AetherPost delivery should maintain an authenticated logical message identity, encrypted durable outbox, bounded retries, recipient authorization and message-bound receipts. Duplicate deliveries must be idempotent; an accepted relay receipt must be distinguished from recipient storage and human reading. BookSmith must preserve authorship, licensing and voluntary contribution. Mysterion Cortex must respect workspace isolation, model provenance, local memory and revocation. The Tree of Life is the navigation and experience layer, not a source of authority or proof of network state.
+
+### 19. Governance, law and social accountability
+
+The Federation distinguishes constitutional governance, ordinary service administration, technical verification and monetary consensus. Constitutional policy establishes rights and limits. Ordinary governance allocates resources and updates bounded parameters. Technical verification provides evidence, not political or financial authority. Consensus orders authorized shared transitions, not the entire life of a community.
+
+The monetary constitution requires protected changes to follow Article XVII's multi-chamber supermajority, public deliberation, machine-readable diff, implementation and economic review and timelock. This paper selects no numeric chamber threshold or amendment duration. A local circle may choose its own rules within applicable common obligations; nested affiliation cannot revoke another person's exit or due-process rights. Emergency controls must be narrowly scoped, auditable, reversible where appropriate, time-limited and subject to review; local isolation of a compromised service is not a universal network shutdown.
+
+Due process requires notice, recorded reasons, evidence access compatible with privacy, independent review and appeal. No administrative balance rewrite, undisclosed monetary authority or permanent arbitrary classification is permissible. Operational trust-like functions must not be confused with the legal formation of a trust, fiduciary status, enforceability, insurance or a jurisdiction's recognition of a digital asset. Those require qualified review for the actual entity, service and jurisdiction. Production exchange, redemption, custody and monetary issuance have separate legal, consumer protection, sanctions, tax, reserve and accounting obligations; the paper authorizes none of them.
+
+### 20. Research, commissioning and measurable success
+
+Completion means a specific capability meets its acceptance contract, not that all future research has ended. The following proposed gates are separate from the dated receipts in section 12 and are not claimed as completed.
+
+| Generation | Demonstration required before advancement |
+| --- | --- |
+| Genesis | Versioned kernel, persistent memory, deterministic state and verified restoration; no hidden monetary initialization. |
+| Awakening | Twelve Native contracts, reference interpreter, cross-runtime positive and negative vectors, bounded execution. |
+| Emergence | Independent enrolled nodes, identity recovery, authenticated transport, revocation and partition drills. |
+| Circulation | Exact ATC policy parity, supply invariant, offline entitlement, replay-safe budgets, independent consensus and Currency Factory isolation in non-monetary environments. |
+| Regeneration | Redshift and Living Treasury research; evidence qualification, appeals, real resource accounting and no unauthorized issuance. |
+| Integration | Native model and Monolithic0de execution, Identity Center and application boundary tests, actual gateway and outbox wiring, reproducible releases. |
+| Independence | Demonstrated alternative operators, portable packages, independently restorable services and actual provider-loss drills. |
+| Civilization | Voluntary interoperable circles, independently assessed inclusion, sustainability and economic utility; separately authorized production where applicable. |
+
+A benchmark suite should publish hardware, software revision, topology, load, data classification, input sizes and test method. Measure finality latency and throughput by workload, network and storage cost, node resource requirements, recovery time and loss window, signature and key size, inference latency and energy, authorization rejection correctness, delivery retry behavior and operator concentration. Report distributions, failures and confidence bounds rather than only favorable averages. Agree on targets with operators before commissioning; no invented numerical performance is claimed here.
+
+Economic simulation should vary participation, issuance, demurrage, production, circulation qualification, adversarial behavior and liquidity conditions; test distributional effects and offline accessibility. Economic metrics are empirical observations, not automatic evidence of human dignity. Publish reproducible methods and limitations. Research environments use explicitly non-monetary fixtures and disabled real-value flags until authorization and acceptance are separately recorded.
+
+Every release receipt binds source and target revisions, toolchain, actual artifact digest, test commands and results, verification scope, unresolved risks and responsible identities. Exact-head independent acceptance, readback and protected integration are required where applicable. Promotion must not inherit success from a previous head. Documentation completion does not commission production software. A complete research paper is compatible with open research questions, and truthful uncertainty is itself part of the design.
+
+### 21. Glossary and boundaries
+
+| Term | Meaning in this edition |
+| --- | --- |
+| Aetherion | The larger sovereign-network and native-intelligence vision. |
+| AetherionCore | Proposed constitutional execution kernel; not assumed to be a deployed Solidity contract. |
+| CircleUnchain | Proposed relational and circulation substrate; Circleunchain remains a compatibility spelling. |
+| Biozoe | Living-economic and participation vision, not a synonym for a traded asset. |
+| Biozoegraphics | Computational discipline of authenticated, consented relationships and operations. |
+| Biozoecurrency | Proposed family of currencies; each retains its own rules and authorization. |
+| Native | One of twelve versioned application/protocol operations, not a novel security algorithm. |
+| Covenant | Versioned, bounded rules and authority for an operation or association; not automatically a legally enforceable contract. |
+| Circle | Independently scoped relational domain with its own purpose, participants and policy. |
+| Monolithic0de | Native engineering capability composing intelligence with governed execution, not a source of autonomous sovereignty. |
+| Witness / Harmony | Evidence authentication / authorized agreement; neither is a universal truth oracle. |
+| Remembrance / Continuity | Scoped causal history / verified recovery of state and rights. |
+| Restoration / Regeneration | Adjudicated correction or compensation / recognition of evidenced restorative activity. |
+| Pulse | Non-transferable resource accounting, not money or political power. |
+| Commissioning | Authorized, independently verified operation in the actual target environment. |
+
+### 22. The continuing covenant
 
 The aim is not to build a new master for humanity. It is to build a network in which no master is necessary for human beings to create, remember, communicate, learn, govern and restore together. Sovereignty is not isolation; it is the capacity to enter relationships without surrendering the freedom to leave them. Intelligence is not the sovereign; it serves the sovereign. Memory is not surveillance; it serves continuity. Abundance is not a promise of effortless wealth; it is the refusal to make exclusion a permanent condition of participation.
 
 If the roots remain human, the fruits may become intelligence, knowledge, healing, creativity and freely shared possibility. If the tree can shelter freedom without enclosing it, then every effort to plant this tree will have been worthwhile.
 
-### Primary continuation sources
+### Primary continuation sources and technical references
+
+**External technical references for this edition**
+
+- National Institute of Standards and Technology. (2024). [Approval of FIPS 203, 204 and 205](https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved).
+- IETF. (2020). [RFC 8785: JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html).
+- IETF. (2025). [RFC 9700: Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700.html).
+- IETF. (2026). [RFC 10017: OAuth 2.0 for Browser-Based Applications](https://www.rfc-editor.org/rfc/rfc10017.html).
+
+**Federation primary sources**
 
 - [V70 — Biozoegraphics, CircleUnchain and the Living Spectrum Economy](v70-biozoegraphics-circleunchain-redshift.md)
 - [V∞ — The Biozoe Civilization Engine](biozoe-civilization-engine.md)
@@ -130,6 +287,10 @@ This is an editorial and architectural proposal supported by dated, attributed e
 ---
 
 ## Historical foundation — original Flight Paper
+
+Status: Source synthesis and flagship technical manifesto draft.
+
+The following is the historical edition, not current policy. Its executive synthesis and subsequent text are preserved.
 
 ## Executive Synthesis
 
