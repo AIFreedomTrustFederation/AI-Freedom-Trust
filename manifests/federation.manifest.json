@@ -29,5 +29,25 @@
   "maturity": {
     "holographicTrustLayer": "doctrinal-conceptual",
     "aetherCoreResearch": "exploratory-reproducible-awaiting-external-review"
+  },
+  "flightPaper": {
+    "manifest": "manifests/aetherion.flight-paper.json",
+    "schema": "schemas/flight-paper.v0.schema.json",
+    "projection": "manifests/aetherion.flight-paper.projection.json",
+    "documentId": "aift.flight-paper.aetherion",
+    "edition": "Second Genesis",
+    "status": "living-research-manuscript",
+    "commit": "39070879a32ed6164a302462f30fa39a1eea2107",
+    "gitBlob": "618eb0ea8f0cf76b87bd10fe6f1c9a2bfa5156e0",
+    "chapterCount": 24,
+    "claimCount": 10,
+    "projectionSha256": "9a131837b76121074edf411210df1442ecc0ab6fe434a7f4b53715ef35a66f8e",
+    "authority": {
+      "ratifiedAmendment": false,
+      "executionAuthorized": false,
+      "monetaryActivation": false,
+      "productionCertified": false
+    },
+    "evidenceStatus": "living-research-manuscript"
   }
 }
