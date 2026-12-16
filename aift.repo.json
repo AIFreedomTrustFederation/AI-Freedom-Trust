@@ -3,11 +3,12 @@
   "name": "AI-Freedom-Trust",
   "layer": "doctrine",
   "role": "doctrine, trust research, alignment papers, and constitutional philosophy",
-  "workspacePath": "/data/data/com.termux/files/home/AIFT/AI-Freedom-Trust",
+  "workspacePath": "${AIFT_WORKSPACE}/AI-Freedom-Trust",
   "federation": {
     "workspace": "AIFT",
-    "controlPlane": "/data/data/com.termux/files/home/AIFT/aift-os.sh",
-    "manifest": "/data/data/com.termux/files/home/AIFT/manifests/workspace.json"
+    "controlPlane": "${AIFT_WORKSPACE}/aift-os.sh",
+    "manifest": "${AIFT_WORKSPACE}/manifests/workspace.json",
+    "workspaceDefault": "$HOME/AIFT"
   },
   "commands": {
     "status": "git status --short",
@@ -19,5 +20,75 @@
     "inspectable": true,
     "sovereignByDefault": true,
     "aiBehindProviderInterfaces": true
+  },
+  "module": {
+    "id": "federation:module:aift.doctrine",
+    "kind": "doctrine",
+    "revision": {
+      "binding": "exact-git-head",
+      "recordedBy": "AIFT-OS registry observed_head; acceptance receipts name the exact head they tested"
+    },
+    "provides": [
+      "federation:capability:aift.doctrine.read",
+      "federation:capability:aift.doctrine.flight-paper.projection"
+    ],
+    "requires": [],
+    "dependencies": {
+      "native": [],
+      "external": [
+        {
+          "name": "PyPI",
+          "kind": "package-registry",
+          "purpose": "development dependency install (lockfile pinned)",
+          "required": true
+        },
+        {
+          "name": "GitHub Actions",
+          "kind": "ci",
+          "purpose": "hosted verification; the same gates run locally",
+          "required": false
+        }
+      ]
+    },
+    "lifecycle": {
+      "install": "python3 -m pip install -r requirements-dev.txt",
+      "verify": "python3 -B scripts/validate_doctrine.py && python3 -B scripts/generate_flight_paper_projection.py --check && python3 -B -m unittest discover -s tests -v"
+    },
+    "resources": {
+      "runtimes": [
+        {
+          "name": "python3",
+          "version": ">=3.11"
+        }
+      ],
+      "network": "install-only",
+      "secrets": [],
+      "permissions": []
+    },
+    "offline": {
+      "operable": "full",
+      "detail": "Validation and tests are local Python; only the optional dev install needs PyPI."
+    },
+    "recovery": {
+      "source": "Re-clone the default branch from GitHub or any federation git mirror; all source is in git.",
+      "verifyAfterRestore": "lifecycle.verify"
+    },
+    "acceptance": {
+      "gates": [
+        {
+          "id": "verify",
+          "command": "lifecycle.verify",
+          "kind": "executable"
+        }
+      ],
+      "ledger": "AIFT-OS:registry/acceptance-baseline.json",
+      "classification": [
+        "verified",
+        "partial",
+        "failed",
+        "unverified"
+      ]
+    },
+    "visibility": "public"
   }
 }
