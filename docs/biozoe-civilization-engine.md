@@ -19,6 +19,10 @@ The longer-term proposal is BiozoeScript, a declarative constitutional programmi
 
 Biozoegraphic Natives are application and protocol operations, not invented substitutes for cryptographic signatures, encryption or integrity checks. Retain reviewed security foundations behind replaceable adapters, without required dependence on any cryptocurrency network or chain SDK.
 
+## Biozoegraphic Integrity (V76.2)
+
+Biozoegraphics is the computational discipline; Biozoegraphic Integrity is its security domain; the proposed Sovereign Integrity Engine is its portable foundation for authentication, confidentiality, provenance and verification. CircleUnchain is the relational infrastructure; Biozoecurrency is the living currency family; Aetherion integrates scoped capabilities. Humanity remains the author. Sovereign Integrity Providers use reviewed security implementations without giving the engine authority to consent, mint, govern or approve its own work. Use Federation-facing vocabulary without concealing external standards, audit terminology or implementation identifiers. See the [proposed engineering contract](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/70adf4547162ecdde121e247a035eccff78ab9c4/docs/sovereign-integrity-engine.md); no runtime capability or production release is claimed.
+
 ## 3. Complete Living Spectrum Economy
 
 | Spectrum | Temporal/relational meaning | Proposed economic expression |
@@ -51,6 +55,10 @@ Infinite abundance is the endless opportunity for authorized generation and prod
 | Living Equilibrium | Observe real economic conditions, simulate alternatives, and ratify policy within constitutional limits. |
 
 The current [Monetary Constitution](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/b4f7b31b1f45450dcec8ec3a6060dab24ef948fe/MONETARY-CONSTITUTION.md) remains authoritative, including equal validator votes, five issuance classes, offline entitlements, historical demurrage, supply accounting, no privileged allocations and bounded conversion. No generic discretionary mint, compulsory creed, human worth score or guaranteed appreciation. Older collateral examples describe a separate governed capacity, not automatic monetary authority.
+
+## V77 — Universal Sovereign Generation
+
+The Living Currency Factory extends sovereign economic participation: individuals and independent circles may define their own lawful currencies, while eligible people may claim Federation currency entitlements under the respective ratified covenants. Biozoegraphic Co-Generation coordinates both in one voluntary session without merging monetary authority. No purchase of a Federation coin, compulsory conversion, privileged creation, automatic matching issuance, or multiplication of baseline entitlements. Independent currencies preserve separate namespace, governance and supply; their units imply no Federation backing. Federation entitlements remain accessible without creating a currency. Initial acceptance is nonmonetary and synthetic only; see the [V77 engineering proposal](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/c91aafc64bb312a660689fab35ff46488eed5c8f/docs/v77-universal-sovereign-generation.md). No enacted amendment or production authority is implied.
 
 ## 5. Living Treasury and CircleCommons
 
@@ -93,7 +101,7 @@ BiozoeScript (language), BiozoeVM (bounded covenant execution), CircleFS (consen
 
 Genesis: native kernel and persistent memory. Awakening: instruction set and interpreter. Emergence: identity and independent nodes. Circulation: monetary policy parity and Currency Factory. Regeneration: Redshift and Living Treasury. Integration: native Federation applications. Independence: resilient packages, storage, networking and compute. Civilization: voluntary, interoperable living economies.
 
-Every generation requires actual executable artifacts, negative tests, independent acceptance, documented limitations and protected integration against main. Do not duplicate the existing native foundation PR #56. See the [V∞ engineering architecture](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/110b7307f4171b1166d244ebed0687a5712aaf41/docs/biozoe-civilization-engine-architecture.md) and [V70 engineering specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/110b7307f4171b1166d244ebed0687a5712aaf41/docs/v70-biozoegraphic-natives-implementation.md) for the proposed delivery plan. Production activation remains separate and gated.
+Every generation requires actual executable artifacts, negative tests, independent acceptance, documented limitations and protected integration against main. Do not duplicate the existing native foundation PR #56. See the [V∞ engineering architecture](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/05360c400ecf908f62a59707bc4701a11a037506/docs/biozoe-civilization-engine-architecture.md) and [V70 engineering specification](https://github.com/AIFreedomTrustFederation/Aether_Coin_biozonecurrency/blob/05360c400ecf908f62a59707bc4701a11a037506/docs/v70-biozoegraphic-natives-implementation.md) for the proposed delivery plan. Production activation remains separate and gated.
 
 ## Declaration of Living Civilization
 
