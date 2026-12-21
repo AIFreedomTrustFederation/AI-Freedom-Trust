@@ -1,2 +1,2 @@
 cryptography==50.0.2
-jsonschema>=4.20,<5
+jsonschema>=4.26.0,<5
