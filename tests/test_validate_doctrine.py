@@ -65,6 +65,19 @@ class ValidateDoctrineTests(unittest.TestCase):
     def exit_message(self, exc: SystemExit) -> str:
         return str(exc.exception)
 
+    def test_cdr_discovery_uses_existing_genome(self) -> None:
+        manifest = json.loads((REPO_ROOT / "manifests/federation.manifest.json").read_text(encoding="utf-8"))
+        canonical = manifest["canonicalDocuments"]
+        for name, path in {
+            "ontology": "ONTOLOGY.md",
+            "topology": "TOPOLOGY.md",
+            "livingAtlas": "LIVING_ATLAS.md",
+            "contextualDebt": "docs/contextual-debt.md",
+        }.items():
+            self.assertEqual(canonical[name], path)
+            self.assertTrue((REPO_ROOT / path).is_file())
+        self.assertIn("docs/contextual-debt.md", (REPO_ROOT / "AGENTS.md").read_text(encoding="utf-8"))
+
     def test_rejects_missing_canonical_document(self) -> None:
         tmpdir, root = self.make_fixture_repo()
         self.addCleanup(tmpdir.cleanup)

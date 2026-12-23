@@ -10,6 +10,14 @@ Extend [SOP-ALOHA-001](../SOP-ALOHA-001.md), the existing genome, ontology, topo
 
 Before changing a domain, inspect its AGENTS.md, relevant documentation, source, tests and cross-repository contracts at identifiable revisions. Follow applicable authority and security boundaries. Record missing context rather than inventing it. Prefer existing canonical files to new parallel documents. Update affected documentation alongside implementation. Preserve conflicting decisions and their provenance; resolve only within delegated authority. Do not publish private conversations, secrets or personal data.
 
+## Discover only the knowledge relevant to a task
+
+Start with the [Federation manifest](../manifests/federation.manifest.json), follow its canonical document references, and then inspect the owning repository's AGENTS.md and native module or interface contract. Expand to related domains only when a dependency, contradiction, authority boundary or evidence gap requires it. Use data and links at known revisions; do not copy whole conversations or the entire genome into a prompt. Existing repository-native manifest, Atlas and evidence tooling remain the authoritative discovery surfaces.
+
+The activation instruction is: Read the applicable Federation genome, repository instructions, architectural contracts and current evidence. Continue the authorized work while preserving established invariants, reconciling documentation and reducing contextual debt.
+
+An explicit relationship type (owns, implements, depends on, extends, integrates with, supersedes, verifies, contradicts, documents, requires or derives from) must name its source and target, provenance, version and evidence class. Conceptual relationships and observed runtime dependencies are distinct. Use existing [ontology](../ONTOLOGY.md), [topology](../TOPOLOGY.md), [Living Atlas](../LIVING_ATLAS.md) and owner manifests; no separate graph service or global lock.
+
 ## Reconciliation loop
 
 Receive a decision or evidence; inspect current canonical sources; name the discrepancy; propose a minimal correction; obtain consent where required; implement; verify exact revisions; record; return. Independent repositories may reconcile concurrently. No global lock, central runtime dependency, or mandatory deadline is introduced.
@@ -20,7 +28,7 @@ Each gap has a stable ID, owning repository/domain, source reference (redacted w
 
 ## Initial recovery queue
 
-All entries below are uninspected hypotheses unless specifically evidenced; do not infer implementation or readiness from the queue.
+These are recovery domains, not an inventory of confirmed debt. Uninspected items remain unknown; the dated evidence snapshot below supersedes that initial classification only within its inspected scope.
 
 | ID | Domain | Reconciliation target |
 | --- | --- | --- |
@@ -40,6 +48,31 @@ All entries below are uninspected hypotheses unless specifically evidenced; do n
 | CDR-001-14 | Ontology / portal | Consistent Federation terminology without misrepresenting capabilities |
 
 Resolve exact owning repository paths against the current manifest and actual code before editing. Recover historical decisions from authorized sources; never treat a summary as complete evidence.
+
+## Initial census coverage (2026-12-23)
+
+Authenticated installation and owner-affiliation discovery each enumerated 27 accessible Federation repositories: 20 public and seven private, with no archived records returned. All 27 default-branch revisions were retrieved, and README, AGENTS and repository manifest discovery was inspected at those revisions. Associated organizations and inaccessible repositories remain outside this observed scope; absence from installation discovery is not proof of nonexistence.
+
+- Public entries: 20/20 have a readme (including an upstream README without a suffix); 15/20 have root AGENTS.md; 19/20 have a root or established repository-local manifest. Four non-fork repositories lack root agent instructions; the remaining case is an upstream fork whose instructions should not be rewritten. AIFT-Skills lacks both inspected manifest conventions.
+- Private entries (aggregate only): 7/7 default heads inspected, 6/7 README, 3/7 AGENTS, 3/7 manifest. Do not publish private names, repository URLs, or detailed private implementation inventory.
+- [AIFT-OS registry at 653c69a](https://github.com/AIFreedomTrustFederation/AIFT-OS/blob/653c69a7bc7479ca84b6d5c1f198ea04d1dbad5b/registry/federation-registry.json) lists 23 historical records (19 public and four redacted private). All 19 recorded public heads differ from the new observations. [Ownership catalog at 94bf1c4](https://github.com/AIFreedomTrustFederation/.github/blob/94bf1c446588f4e4e4282829b449868584c5a3e3/federation.repositories.json) contains 22 historical entries; AIFT-Skills is absent from both. The .github root manifest lookup misses its actual [repository-local contract](https://github.com/AIFreedomTrustFederation/.github/blob/94bf1c446588f4e4e4282829b449868584c5a3e3/.aift/repo.json). Reconcile the native discovery generator and owner catalog, not the historical evidence by hand.
+- The [Genesis Atlas](https://github.com/AIFreedomTrustFederation/AIFT-Genesis/tree/722394d88ffec7a815ede64fb3f7ecb4f2902641) distinguishes canonical meaning, instantiated reality and observed runtime. Its conceptual graph and the OS operational registry have different scopes; the Atlas is not the exhaustive repository inventory.
+
+These are observed documentation entry-point and inventory gaps, not a complete implementation, test, security, dependency or acceptance census. Report these denominators separately and preserve previous acceptance records against their original revisions rather than carrying them forward. No weighted debt score is warranted yet.
+
+## Initial reconciliation evidence (2026-12-23)
+
+The Founder commissioned the recovery and terminology decisions in CDR-001 on 2026-12-23. Public links below are pinned source or candidate references, not release attestations. Local execution reports are identified by provenance class only; private records and conversations are not published.
+
+| Domain | Observed gap or existing work | Owner / next evidence |
+| --- | --- | --- |
+| CDR-001-01 | The exact 50-point Monolithic0de design register and V26.1–V26.5 local execution reports were recovered from founder-authorized history. Main at `653c69a7bc7479ca84b6d5c1f198ea04d1dbad5b` still has a global exclusive store lock and a mandatory 600-second protected-operation cumulative limit; the lease contract's two-hour text is inconsistent with source and newer status documentation. V26.2–4 local acceptance is not integrated; V26.5b stopped at source fingerprint preflight. | AIFT-OS: [current authority status](https://github.com/AIFreedomTrustFederation/AIFT-OS/blob/653c69a7bc7479ca84b6d5c1f198ea04d1dbad5b/docs/V16-authority-status.md), [lease contract](https://github.com/AIFreedomTrustFederation/AIFT-OS/blob/653c69a7bc7479ca84b6d5c1f198ea04d1dbad5b/docs/ULP-002-LEASE-CONTRACT.md). Preserve the full 50-point register and exact V26 evidence in the owner repository after inspecting the active branch. No claim of V26 integration. |
+| CDR-001-02/04 | Native OS architecture exists in the platform documentation; current README underreports active federation and observatory CLI surfaces. Local runtime and native Android implementation require a separate exact-source and physical-device evidence distinction. | AIFT-OS [platform architecture](https://github.com/AIFreedomTrustFederation/AIFT-OS/blob/653c69a7bc7479ca84b6d5c1f198ea04d1dbad5b/docs/platform/README.md); AIFT-Runtime [current main](https://github.com/AIFreedomTrustFederation/AIFT-Runtime/tree/cea0af40f134e477ec179d20b7bff8faf3df9ac8). Owner docs to reconcile actual CLI/provider/application interfaces, not infer operational acceptance. |
+| CDR-001-03/14 | The ontology omitted the Founder’s Creative Intelligence terminology and evolving Living Fabric public framing. | This candidate adds definitions to [ONTOLOGY.md](../ONTOLOGY.md) and distinguishes the temporal and intelligence registers in [TOPOLOGY.md](../TOPOLOGY.md). Downstream candidates and user-facing terminology still require their own evidence and review. |
+| CDR-001-05/13 | Existing sovereign cloud plan and signed peer discovery are already under development; VPS has native storage, gateway and loopback mail evidence but not verified two-host physical redundancy, global DNS delegation or production native mail cutover. | AIFT-OS [#272](https://github.com/AIFreedomTrustFederation/AIFT-OS/pull/272) at `b5c702b8809d41867637299d291b68174c2a7e11`, [#273](https://github.com/AIFreedomTrustFederation/AIFT-OS/pull/273) at `e72c543de1c1e37bd5139adf59ffa4ba2a01eee8`; VPS [native cloud baseline](https://github.com/AIFreedomTrustFederation/VPS/blob/74060540ee8813d4fe56dc393b190ec1101b7116/ops/federation-cloud.md). Reuse native code; prove inbound reachability, identity profile, recovery and public DNS/TLS separately. |
+| CDR-001-09/10/11 | Existing Genesis and OS candidates carry geometry, Eternal Now research and evidence indexing. A spectrum terminology inconsistency remains; the specific Krystal construction has a confirmed documentation/implementation divergence: the documented doubling exponent and executed exponent differ. The pinned private source was inspected; its locator remains restricted. Neither is a verified physical phenomenon. | AIFT-Genesis [#25](https://github.com/AIFreedomTrustFederation/AIFT-Genesis/pull/25) at `dcfba346d2d2ae9d575a658dd55588fb2e6c883b`, [#24](https://github.com/AIFreedomTrustFederation/AIFT-Genesis/pull/24) at `20a605997b42e4a7b478b5ccba33283e88277fee`, [#22 evidence index](https://github.com/AIFreedomTrustFederation/AIFT-Genesis/pull/22) at `a70e94b5d0e813833afe8b0d3836de091c563647`; AIFT-OS [#271](https://github.com/AIFreedomTrustFederation/AIFT-OS/pull/271) at `5102ecd0f5be64aa0ae36f9b0cb0e5bb6faea7e6` has failed CI/integration gates. Do not represent these as accepted or duplicate their infrastructure. |
+
+This snapshot records specific inspected sources rather than a completed Federation-wide debt measure. CircleUnchain, Biozoe, Qrypt, DreamWeaver and other domains retain their independent recovery and verification requirements; absence from this table is not proof of absence of debt.
 
 ## Measurement
 

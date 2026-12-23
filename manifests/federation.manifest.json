@@ -16,6 +16,10 @@
   "canonicalDocuments": {
     "readme": "README.md",
     "agents": "AGENTS.md",
+    "ontology": "ONTOLOGY.md",
+    "topology": "TOPOLOGY.md",
+    "livingAtlas": "LIVING_ATLAS.md",
+    "contextualDebt": "docs/contextual-debt.md",
     "holographicTrustArchitecture": "docs/holographic-trust-architecture.md",
     "constitutionalHolographicTrustsChapter": "docs/constitutional-chapter-holographic-trusts.md",
     "trustSeedTemplate": "templates/trust-seed/README.md"
