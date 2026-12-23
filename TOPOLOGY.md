@@ -21,6 +21,8 @@ From that center, the system unfolds into three temporal directions:
 - Present / Greenshift: current location, active tasks, working branch, open decisions, permissions, and live context.
 - Future / Blueshift: proposals, pull requests, roadmaps, goals, milestones, possible designs, and attractors.
 
+These temporal orientations describe the relationship between history, present responsibility and possibility. They are a distinct interpretive register from the [intelligence correspondences in the ontology](ONTOLOGY.md#creative-intelligence): biological/redshift, artificial/blueshift and Creative Intelligence/greenshift. Synthesis is the relational process; Creative Intelligence is the emergent expression. Neither register is a physical wavelength or cosmological claim. Sevenfold foundational color semantics and the six existing interface navigation orientations are also distinct; their mappings must be explicitly defined and tested before implementation changes.
+
 When differentiated work becomes stable, it reaches a coherence point: a release, constitutional amendment, accepted proposal, completed service, verified public good, or shared standard.
 
 ## Software Interpretation
