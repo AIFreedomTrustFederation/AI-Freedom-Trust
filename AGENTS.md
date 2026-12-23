@@ -95,3 +95,7 @@ Every handoff should state:
 - whether raw data was required or unavailable;
 - whether generated artifacts changed;
 - remaining evidence gaps or review needs.
+
+## Living Knowledge Convergence (CDR-001)
+
+Follow [CDR-001](docs/contextual-debt.md) when recovering architectural decisions or changing Federation knowledge. Inspect canonical domain documentation and implementation before acting; reconcile affected knowledge with the change, preserve provenance and unresolved conflicts, and report verification boundaries. This supplements existing consent, validation and stewardship requirements; it introduces no new centralized authority.
