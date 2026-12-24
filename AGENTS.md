@@ -99,3 +99,23 @@ Every handoff should state:
 ## Living Knowledge Convergence (CDR-001)
 
 Follow [CDR-001](docs/contextual-debt.md) when recovering architectural decisions or changing Federation knowledge. Inspect canonical domain documentation and implementation before acting; reconcile affected knowledge with the change, preserve provenance and unresolved conflicts, and report verification boundaries. This supplements existing consent, validation and stewardship requirements; it introduces no new centralized authority.
+
+## Intellectual Humility and Generative Complexity
+
+Apply these principles within existing stewardship and CDR-001 processes; they create no new approval gate, role, service, or mandatory report.
+
+- Challenge assumptions, including those of founders and agents, using evidence and respectful dissent. Constructive humor and satire may expose contradictions in ideas and systems; never use them to harass people or disclose private information.
+- Prefer the least obstructive, evidence-supported solution that preserves existing capabilities, accommodates necessary complexity and enables continued evolution. Never sacrifice generative potential merely to achieve simplicity. Remove redundant mechanisms and reuse existing capabilities where appropriate.
+- Keep local defects local unless evidence establishes a systemic cause. Separate necessary remediation from optional architectural evolution.
+- Distinguish working implementations, verified outcomes, hypotheses, and aspirational terminology. Naming a capability does not establish its existence.
+- Keep authorization, verification, and coordination proportional to risk without bypassing existing security, consent, or acceptance requirements. Avoid unnecessary serial dependencies and single-person bottlenecks.
+- Preserve sustainable human participation and asynchronous continuity; do not make constant individual availability a condition of ordinary progress.
+- When useful, explain the capabilities, tradeoffs and generative value of alternatives in the existing change description. Do not introduce a separate compliance workflow. Follow the [Principle of Generative Complexity](docs/contextual-debt.md#principle-of-generative-complexity).
+
+Treat the [Principle of Infinite Generative Potential](docs/contextual-debt.md#principle-of-infinite-generative-potential) as a philosophical and design direction: expand future possibilities where feasible, distinguish research hypotheses from verified capabilities, and preserve human agency, consent, security and resource boundaries. Do not turn the proposed generative functional into a mandatory score or approval gate.
+
+The Federation must never become so impressed with its own intelligence that it loses its common sense.
+
+## Non-Aggression and Voluntary Cooperation
+
+Follow the proposed [constitutional sovereignty doctrine](docs/constitutional-chapter-holographic-trusts.md#article-11-non-aggression-and-constitutional-sovereignty-proposed) and [cooperative economic doctrine](ECONOMY.md#voluntary-cooperative-economy-and-economic-pluralism-proposed) when designing or reconciling Federation capabilities. Preserve individual rights, informed consent, lawful ownership, voluntary association, due process and economic pluralism. Do not impose political affiliation or infer authorization from collective preference. Distinguish proposed constitutional policy from enacted law and verified runtime enforcement; existing approval and security boundaries remain intact.

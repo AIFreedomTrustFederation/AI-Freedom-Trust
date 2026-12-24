@@ -131,3 +131,16 @@ AI must not represent an investment, legal structure, or regulated offering as a
 ## Design Goal
 
 The Federation economy should feel like a living ecosystem: seeds become projects, projects become branches, work becomes fruit, and fruit nourishes new seeds.
+
+## Voluntary cooperative economy and economic pluralism (proposed)
+
+The Founder proposes a libertarian socialist economic direction bounded by the [Non-Aggression Principle and constitutional sovereignty](docs/constitutional-chapter-holographic-trusts.md#article-11-non-aggression-and-constitutional-sovereignty-proposed). This is a Federation-specific proposal, not a claim that libertarian political traditions agree on property or redistribution.
+
+- Protect personal property and lawful private ownership while enabling voluntarily constituted worker-owned enterprises, cooperative patronage and equitable distribution under transparent agreements.
+- Enable democratically stewarded common resources and shared compute, storage and network infrastructure where title, consent and jurisdiction permit; protect minority rights, exit and existing obligations.
+- Permit peaceful coexistence of cooperatives, independent enterprises and lawful private capital markets. No compulsory economic or ideological affiliation.
+- Explore voluntary contributions, dues, lawful bonds and community funding for public goods, mutual aid, education, ecological restoration and universal access to foundational opportunities (Universal Inheritance). Support economic security regardless of conventional employment status, subject to actual funding and lawful eligibility.
+- Preserve intellectual commons through open-source collaboration and consensual licensing, not unauthorized appropriation.
+- Distinguish voluntary pooled redistribution from compulsory taxation, expropriation or price controls. Democratic preference alone does not resolve conflicts with individual rights, consent or applicable law. Any proposed compulsory public policy remains a separate unresolved constitutional and jurisdictional question, not authority granted by this document.
+
+No guaranteed income, funding capacity, investment return, legal status or operational implementation is asserted. Existing treasury solvency, labor, accounting, privacy and compliance boundaries remain intact.

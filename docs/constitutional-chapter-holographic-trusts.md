@@ -82,3 +82,31 @@ The Federation is one pattern expressed through many local instances.
 The whole exists in every part as constitutional structure, not as centralized possession of every part's private life.
 
 Every trust is invited to grow as a sovereign tree within a larger forest of voluntary cooperation.
+
+## Article 11: Non-Aggression and Constitutional Sovereignty (proposed)
+
+The Founder proposes the Non-Aggression Principle (NAP), informed by libertarian political thought, together with a libertarian socialist commitment to voluntary cooperation and equitable stewardship. Participation shall not require political party membership or ideological conformity. This is proposed Federation doctrine, not an assertion of enacted law or party endorsement.
+
+No participant shall initiate violence, coercion, fraud, unauthorized access or appropriation against another. Legitimate defensive protection and remedies shall be lawful, necessary, proportionate and accountable. Disputes require evidence, impartial review, notice, opportunity to respond and appeal where applicable. Constitutional governance and rule of law are compatible with local sovereignty; neither anarchy nor unchecked collective authority is the proposed model. Transformation shall be peaceful.
+
+Individuals retain personal property, privacy, freedom of expression, association and withdrawal. Shared resources and cooperative property shall be governed by transparent agreements, legitimate title and delegated authority; no collective claim automatically extinguishes individual rights. Consent shall be informed, scoped and revocable prospectively, subject to lawful existing obligations and third-party rights.
+
+No individual shall be sacrificed to the collective, and no collective shall become the instrument of individual domination. Cooperation shall arise through consent, authority through legitimate delegation, accountability through due process, and prosperity through the cultivation of shared generative potential.
+
+### Architectural implications
+
+| Domain | Proposed constitutional responsibility |
+| --- | --- |
+| Monolithic0de | Scoped authorization, prevention of unauthorized mutations, proportionate enforcement and accountable remedies. |
+| FIAM | Self-controlled identity and delegated access. |
+| Qrypt | Privacy and selective disclosure. |
+| FractalHub | Consent-based distributed resource stewardship. |
+| Biozoe | Voluntary cooperative and regenerative economics under applicable law. |
+| CircleUnchain | Inspectable provenance and accountability without unnecessary personal disclosure. |
+| Aetherion | Intelligence operating within delegated consent. |
+| Mysterion | Coordination without centralized domination. |
+| Genesis Experiment | Research alternative governance and economic arrangements without claiming simulated outcomes establish real-world validity. |
+
+These are design requirements for owner-specific reconciliation, not verified runtime guarantees. No universal administrator, new approval engine or global lock is introduced by this draft. See [economic doctrine](../ECONOMY.md) and [Generative Complexity](contextual-debt.md#principle-of-generative-complexity).
+
+**Unity without uniformity. Cooperation without coercion. Sovereignty without isolation. Prosperity without exploitation.**

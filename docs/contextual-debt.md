@@ -78,6 +78,105 @@ This snapshot records specific inspected sources rather than a completed Federat
 
 Report counts of inspected domains, confirmed gaps, closed gaps, disputed gaps and unknown coverage. Proposed normalized debt index: 30% undocumented decisions, 25% documentation/implementation divergence, 20% cross-repository inconsistency, 15% missing acceptance evidence, 10% terminology inconsistency. Each component is confirmed unresolved items divided by inspected applicable items in that category. Publish denominators and coverage; do not compute an aggregate if a component lacks coverage. Weights are provisional and not an observed baseline.
 
+## Intellectual self-correction in practice
+
+Apply the [agent stewardship principles](../AGENTS.md#intellectual-humility-and-generative-complexity) through existing Federation functions, not a new enforcement engine. Intellectual self-correction means recognizing contradictions, revising assumptions and abandoning unsuccessful approaches. Constructive irreverence is one means of exposing contradictions; evidence remains the basis of engineering decisions.
+
+### Principle of Generative Complexity
+
+Founder-authorized philosophical and engineering principle: eliminate complexity that obstructs emergence; cultivate complexity that enables emergence. The Federation rejects simplicity as an overriding objective or universal measure of intelligence, civilization or cultural development. Occam's razor is a limited heuristic favoring fewer unnecessary assumptions among comparably adequate explanations, not a law that reality must be simple or that richer systems are inferior. The philosophical rejection of universal reductionism is not an empirical claim that use of the heuristic causes civilizational decline.
+
+Necessary complexity includes differentiation, cultural richness, adaptive diversity, distributed sovereignty, mathematical richness, creative expression and emergent intelligence. Unnecessary complication includes redundant mechanisms, duplicated implementations, artificial bottlenecks, unsupported assumptions and avoidable procedural overhead. Evaluate complexity by its contribution to capability, freedom, adaptability, diversity, creativity and resilience, alongside evidence, safety and resource costs. Neither complexity nor simplicity is intrinsically superior. Fractal generative rules illustrate how economical mechanisms can produce rich structures; do not discard the richness of their outputs merely to simplify a system.
+
+Prefer the least obstructive, evidence-supported solution that preserves existing capabilities, accommodates necessary complexity and enables continued evolution. Never sacrifice generative potential merely to achieve simplicity. This principle does not waive security, consent, verification or resource constraints, nor does it establish a new approval mechanism.
+
+**Simplify the obstacles, not the possibilities.**
+
+### Principle of Infinite Generative Potential
+
+Founder-authorized philosophical extension of Generative Complexity. Reductionist inquiry examines constituent mechanisms; generative inquiry examines what can emerge through their relationships. Both are useful. Neither is a universal measure of value. Infinite potential is an aspirational philosophical framing, not a claim of infinite physical resources or demonstrated computational capacity.
+
+The Generative Imperative:
+
+- The purpose of intelligence is not merely to understand existence, but to expand the possibilities of existence through understanding.
+- The purpose of civilization is not merely to survive, but to cultivate increasingly rich conditions for life, freedom, creativity, relationship and discovery.
+- The purpose of technology is not merely to reduce human effort, but to expand the horizons of human and artificial creative potential.
+- The purpose of the Federation is not to impose a final form upon intelligence, but to cultivate the conditions through which intelligence may continually discover new forms of becoming.
+
+A conceptual recursive cycle is potential → differentiation → relationship → synthesis → transcendence (expansion beyond prior organizational limits) → renewed potential. This is a design and philosophical model, not an established physical law. Where feasible, completed work should expand the space of future solutions while preserving consent, safety, sustainability and existing capabilities.
+
+### Generative potential research hypothesis
+
+A candidate research functional for a system S is:
+
+`G(S) = sum_i(w_i * P_i(S)) / (1 + lambda * F(S) + mu * R(S))`
+
+Here P_i are measurable capability dimensions (e.g., creativity, adaptability, interoperability, diversity, autonomy, resilience and capacity to generate new capabilities); w_i are context-dependent nonnegative weights; F is unnecessary operational friction; R is resource expenditure; lambda and mu are nonnegative cost coefficients. Normalize quantities to dimensionless, comparable scales before aggregation, disclose weights and uncertainty, and compare within explicitly bounded contexts. This is an unvalidated research proposal, not a physical law, production metric, universal value function or mandatory optimization target. Test sensitivity, measurement validity and tradeoffs; do not aggregate away essential capabilities or treat consent, safety and rights as expendable costs. No new scoring service or acceptance gate is authorized.
+
+### Generative civilization: architectural implications
+
+These are intended design directions, not assertions of implemented capability. Reconcile them with owning repository contracts and evidence before implementation.
+
+| Domain | Generative direction |
+| --- | --- |
+| Monolithic0de | Enabling authority rather than restrictive permission; preserve security and delegated authority. |
+| Aetherion | Cultivate and synthesize intelligence beyond inference alone. |
+| FractalHub | Distributed creation as well as storage. |
+| CircleUnchain | Preserve provenance of emergence and creation as well as records of transactions. |
+| Biozoe | Explore meaningful value creation beyond accumulation; preserve legal and empirical boundaries. |
+| Mysterion | Steward evolving relational knowledge rather than orchestration alone. |
+| Genesis Experiment | Research conditions for emerging intelligence, culture, cooperation and civilization. |
+| Living Tree of Life | Navigable representation of the evolving ecosystem, distinguishing conceptual mappings from instantiated and observed behavior. |
+
+**Do not minimize existence. Minimize that which prevents existence from flourishing.**
+
+### Operational application
+
+| Domain or function | Expected behavior |
+| --- | --- |
+| Monolithic0de | Facilitate authorized execution; remove unnecessary serialization and authority bottlenecks without weakening security. |
+| Mysterion | Coordinate reconciliation while reducing administrative overhead and duplicate work. |
+| Hermes | Independently verify outcomes with risk-proportionate acceptance evidence. |
+| Aetherion | Distinguish mathematical hypotheses, experimental findings and verified implementations. |
+| Booksmith | Consolidate canonical knowledge rather than duplicate documentation. |
+| ALIA | Identify actionable operational failures rather than accumulate reports without a next action. |
+| CDR-001 | Reduce contextual debt without creating recursive documentation obligations. |
+| AIFT-OS | Extend existing native capabilities where suitable; introduce new modules or dependencies when their demonstrated or explicitly experimental generative value warrants their costs. |
+
+### Engineering decision loop
+
+Discover the defect; isolate its first actionable root cause; select the least obstructive evidence-supported correction that preserves necessary complexity and generative potential; verify actual behavior against applicable invariants; integrate when eligible. Separate optional architectural evolution from necessary remediation. Expand scope only when evidence demonstrates a systemic cause. Agents should distinguish the founder's intended outcome from a proposed mechanism, evaluate alternatives for capability, friction, resilience and generative potential, identify unsupported assumptions and surface unintended consequences respectfully. Preserve delegated authority and consent.
+
+### Outcome measurement
+
+Use existing repository, acceptance and operational evidence where available. Compare like-for-like periods and risk classes; record coverage and unknowns. Desired directions are shorter defect resolution time, fewer unnecessary dependencies and duplicate implementations, fewer avoidable manual founder interventions, fewer aging unresolved pull requests, more independently verified capabilities, more successful authorized autonomous operations, and greater documentation-to-implementation consistency. Assess preserved or expanded capabilities, adaptability, diversity and resilience alongside friction reduction; do not treat fewer components or dependencies as success in isolation. These are proposed indicators, not observed improvements or mandatory targets. Do not reward premature closure, reduced test coverage, unsafe autonomy or concealment of failures. No separate score, reporting service, deadline or approval gate is required.
+
+Downstream adoption should occur through existing genome references, repository agent instructions, native workflows and acceptance practices as relevant changes are made. A documentation commit alone does not establish agent adoption or runtime behavior; verify these independently using existing evidence surfaces.
+
+**We should dream without limits, engineer within evidence, and never confuse complexity with intelligence.**
+
+## Relational intelligence and transferable contextual understanding
+
+Extend existing Living Genome discovery into task-bounded contextual understanding. Genome Cortex denotes the proposed relational retrieval and reasoning capability over existing owner manifests, ontology, topology and evidence, not a new centralized service. Synthesis Intelligence denotes collaboration among differentiated intelligences; Creative Intelligence remains the greenshift terminology and synthesis the process. Do not conflate these with demonstrated consciousness or model-weight learning.
+
+
+The [Twelve Living Validator Stones and Living Spectrum](../ONTOLOGY.md#twelve-living-validator-stones-and-living-spectrum) define the proposed twelve-phase semantic register for complex tasks. Genome Cortex may retrieve multiple relevant stone domains concurrently; use stable identifiers, preserve source provenance and avoid treating symbolic relevance as authorization or mandatory consensus.
+
+### Native learning lifecycle
+
+1. Discover task-relevant canonical knowledge at identifiable revisions using existing manifests and owner contracts.
+2. Assemble bounded context with source locators, evidence class, authority, uncertainty and relevant relationships; retain contradictions rather than flattening them.
+3. Reason independently, distinguish retrieved facts from inference and proposed changes, and respect consent and non-aggression.
+4. Return verified discoveries to the owning repository through existing reconciliation and acceptance mechanisms. Preserve attribution, revision and supersession.
+5. Derive training examples only from authorized, appropriately licensed, privacy-reviewed material. Separate retrieval, session memory, feedback, fine-tuning and evaluation; none implies the others.
+6. Evaluate contextual transfer using held-out tasks across available models, including native Aetherion inference. Compare no-context and retrieved-context conditions for factual grounding, contradiction handling, source attribution, independent reasoning, task completion and resource cost. Prevent evaluation leakage and do not claim improved weights without actual training evidence.
+
+### Initial implementation sequence
+
+Inspect the current AIFT-OS native registry and inference interfaces, Aetherion owner contracts, and existing Mysterion discovery surfaces before selecting implementation paths. Reuse existing native retrieval and evidence mechanisms where present. Begin with one bounded cross-repository task and a reproducible context-transfer fixture, then expand based on measured outcomes. Preserve local-first operation, bounded memory, selective disclosure and offline usability. Never require full-genome loading or a single provider, coordinator or model to complete ordinary work.
+
+Mysterion reconciles relationships; Booksmith preserves approved knowledge; Aetherion researches retrieval and training; Hermes independently verifies transfer; ALIA observes deployed behavior. These are existing functions, not serial gates. No new mandatory service, dependency, centralized archive or training pipeline is authorized by this documentation alone.
+
 ## Acceptance
 
 Documentation changes must pass repository-specific validation, diff review and exact-head readback. Implementation claims require relevant tests and independent evidence; production claims require current production observation. Reuse the existing coordination ledger, issue 82 in www.aifreedomtrust.com, and existing automation identities. No new knowledge service, external dependency or duplicate archive is required.
