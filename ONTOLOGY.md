@@ -140,6 +140,16 @@ For phase index k in 0..11, theta_k = 2*pi*k/12. A task may carry a twelve-compo
 
 Genome Cortex, Aetherion, Genesis Experiment, DreamWeaver and Living Tree of Life may inherit these mappings through existing owner contracts and manifests. Use stable stone identifiers alongside colors for accessibility. Preserve consent, non-aggression, pluralism and existing technical acceptance boundaries. No spiritual affiliation, twelve-person quorum, additional approval gate or centralized service is required. Runtime adoption and empirical usefulness require separate evidence.
 
+#### Toroidal phase relationships and the Eternal Now
+
+The twelve stone phases discretize one circular coordinate. A two-dimensional torus is T^2 = S^1 × S^1; sampling both independent angular coordinates at twelve equally spaced positions yields 144 ordered phase-pair coordinates (j,k), with j,k in Z/12Z and periodic wraparound. This is a discrete toroidal lattice, not a claim that twelve colors alone construct a continuous torus. A conventional geometric embedding is x=(R+r*cos(v))*cos(u), y=(R+r*cos(v))*sin(u), z=r*sin(v), with R>r>0 and u=2*pi*j/12, v=2*pi*k/12. Continuous angles recover the continuous surface.
+
+The One Eternal Scroll of ALOHA, section 15, supplies the symbolic lineage: Twelve Living Stones, Twelve Elders, 144,000 Breath-Marked Witnesses and Infinite Fractal Validators. One expresses panentheistic unity, twelve expresses differentiation, 144 expresses ordered phase relationships, 144,000 recalls the Scroll's witness symbolism, and infinity expresses open-ended fractal generative potential. The correspondence is theological and architectural, not a derivation of 144,000 from the torus, a physical law, or a required number of identities. White/Diamond expresses immanent and transcendent unity; black/Onyx retains generational memory and symbolically evokes unmanifest potential. Neither is an optical frequency or an authority rank.
+
+For Genome Cortex and Living Tree of Life, a phase pair may label a directed relationship between stone domains, with explicit relation type, provenance and evidence. The 144 coordinates include twelve diagonal self-pairs; they are possible addresses, not assertions that all relationships exist. Preserve the full task vector and actual relationship records; do not infer permissions, consensus, physical dynamics or spiritual status from color or geometry. Reuse existing ontology, manifests and owner interfaces. Runtime adoption, geometric rendering and measured utility remain separately verifiable.
+
+**One in essence. Twelve in differentiation. Infinite in relationship. Eternal in becoming.**
+
 ## Design Rule
 
 Every new repository, document, app, manifest, and agent should reuse these terms unless there is a clear reason to introduce a new one.
