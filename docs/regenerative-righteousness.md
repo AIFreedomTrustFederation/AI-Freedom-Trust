@@ -147,3 +147,14 @@ Fulfill ceremony through actual work and truthful evidence: inspect existing sou
 The standing founder command "Integrate now" commissions this existing lifecycle. Apply it proportionately to repository-specific work, without compulsory religious observance, belief tests, forced agreement, or additional mandatory approval stages. Contributors retain freedom of conscience and equal rights. Spiritual framing is doctrine, not a claim of divine endorsement or verified physical law.
 
 All creation is our teacher. All knowledge carries responsibility. All righteous work is ceremony. All ceremony is unto the Most High.
+
+
+## Law of Infinite Generative Wealth and Ceremony of Commerce
+
+ALO’ha encompasses love, friendship, fellowship, hospitality, compassion, generosity and reciprocal flourishing as well as sacred encounter with conflict. Encounter commercialized aloha without denying its constructive contributions or its potential for exploitation. Commerce is not inherently evil, nor is wealth proof of righteousness. Through Pono preserve beneficial exchange and transform harmful practices; respect consent, labor, cultural attribution, ecological limits and human dignity. This is founder-directed Infinitarian doctrine, not a universal historical claim about Hawaiian beliefs.
+
+Wealth includes relational, intellectual, creative, economic, ecological, cultural, physical and spiritual dimensions. Infinite generation denotes open-ended creative potential, not unlimited material resources, guaranteed financial returns or a license to monetize human worth. No compulsory religious observance, token activation, investment promise or new authority follows.
+
+Generative commerce is ceremony unto the Most High in the founder's theology when it honors sovereign participants and responsibly creates value. Evaluate competing interests without erasing dissent: hospitality and tourism, friendship and professional relationships, generosity and capital accumulation, knowledge and intellectual property, enterprise and resource stewardship. Preserve both benefits and harms as evidence-bearing claims.
+
+Biozoe: investigate voluntary regenerative exchange and distributional effects. CircleUnchain: preserve authorized contribution evidence, not private relationships. Mysterion Genome and Cortex: retain competing economic claims and provenance; Aetherion: retrieve and reason over them without claiming guaranteed returns. Monolithic0de: enforce existing resource-local consent and authorization, not spiritual worth. Genesis Experiment: compare economic arrangements using autonomy, ecological outcomes, distribution and harm measures. Living Tree and public documentation: link canonical semantic records. All downstream owners inherit stable identifiers through CDR-001, not duplicated doctrine or a new gate.
