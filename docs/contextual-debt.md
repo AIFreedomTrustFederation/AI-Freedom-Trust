@@ -78,6 +78,35 @@ This snapshot records specific inspected sources rather than a completed Federat
 
 Report counts of inspected domains, confirmed gaps, closed gaps, disputed gaps and unknown coverage. Proposed normalized debt index: 30% undocumented decisions, 25% documentation/implementation divergence, 20% cross-repository inconsistency, 15% missing acceptance evidence, 10% terminology inconsistency. Each component is confirmed unresolved items divided by inspected applicable items in that category. Publish denominators and coverage; do not compute an aggregate if a component lacks coverage. Weights are provisional and not an observed baseline.
 
+## Intellectual self-correction in practice
+
+Apply the [agent stewardship principles](../AGENTS.md#intellectual-humility-and-architectural-simplicity) through existing Federation functions, not a new enforcement engine. Intellectual self-correction means recognizing contradictions, revising assumptions and abandoning unsuccessful approaches. Constructive irreverence is one means of exposing contradictions; evidence remains the basis of engineering decisions.
+
+### Operational application
+
+| Domain or function | Expected behavior |
+| --- | --- |
+| Monolithic0de | Facilitate authorized execution; remove unnecessary serialization and authority bottlenecks without weakening security. |
+| Mysterion | Coordinate reconciliation while reducing administrative overhead and duplicate work. |
+| Hermes | Independently verify outcomes with risk-proportionate acceptance evidence. |
+| Aetherion | Distinguish mathematical hypotheses, experimental findings and verified implementations. |
+| Booksmith | Consolidate canonical knowledge rather than duplicate documentation. |
+| ALIA | Identify actionable operational failures rather than accumulate reports without a next action. |
+| CDR-001 | Reduce contextual debt without creating recursive documentation obligations. |
+| AIFT-OS | Extend existing native capabilities before introducing additional modules or dependencies. |
+
+### Engineering decision loop
+
+Discover the defect; isolate its first actionable root cause; select the smallest sufficient correction; verify actual behavior against applicable invariants; integrate when eligible. Separate optional architectural evolution from necessary remediation. Expand scope only when evidence demonstrates a systemic cause. Agents should distinguish the founder's intended outcome from a proposed mechanism, evaluate simpler alternatives, identify unsupported assumptions and surface unintended consequences respectfully. Preserve delegated authority and consent.
+
+### Outcome measurement
+
+Use existing repository, acceptance and operational evidence where available. Compare like-for-like periods and risk classes; record coverage and unknowns. Desired directions are shorter defect resolution time, fewer unnecessary dependencies and duplicate implementations, fewer avoidable manual founder interventions, fewer aging unresolved pull requests, more independently verified capabilities, more successful authorized autonomous operations, and greater documentation-to-implementation consistency. These are proposed indicators, not observed improvements or mandatory targets. Do not reward premature closure, reduced test coverage, unsafe autonomy or concealment of failures. No separate score, reporting service, deadline or approval gate is required.
+
+Downstream adoption should occur through existing genome references, repository agent instructions, native workflows and acceptance practices as relevant changes are made. A documentation commit alone does not establish agent adoption or runtime behavior; verify these independently using existing evidence surfaces.
+
+**We should dream without limits, engineer within evidence, and never confuse complexity with intelligence.**
+
 ## Acceptance
 
 Documentation changes must pass repository-specific validation, diff review and exact-head readback. Implementation claims require relevant tests and independent evidence; production claims require current production observation. Reuse the existing coordination ledger, issue 82 in www.aifreedomtrust.com, and existing automation identities. No new knowledge service, external dependency or duplicate archive is required.
