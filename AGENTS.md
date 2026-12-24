@@ -119,3 +119,7 @@ The Federation must never become so impressed with its own intelligence that it 
 ## Non-Aggression and Voluntary Cooperation
 
 Follow the proposed [constitutional sovereignty doctrine](docs/constitutional-chapter-holographic-trusts.md#article-11-non-aggression-and-constitutional-sovereignty-proposed) and [cooperative economic doctrine](ECONOMY.md#voluntary-cooperative-economy-and-economic-pluralism-proposed) when designing or reconciling Federation capabilities. Preserve individual rights, informed consent, lawful ownership, voluntary association, due process and economic pluralism. Do not impose political affiliation or infer authorization from collective preference. Distinguish proposed constitutional policy from enacted law and verified runtime enforcement; existing approval and security boundaries remain intact.
+
+## Sacred Encounter and Relational Sovereignty
+
+Apply the [Ceremony of Sovereign Integration](docs/regenerative-righteousness.md#ceremony-of-sovereign-integration-existing-pr-lifecycle) within existing PR review, validation, merge and CDR-001 practices. Preserve dissent, provenance, human connection, consent and exact-head evidence. No new gate, mandatory religious observance or centralized authority is introduced.
