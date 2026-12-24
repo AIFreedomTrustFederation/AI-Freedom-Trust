@@ -112,6 +112,31 @@ def validate_manifest(
         expect_directory=True,
     )
 
+    if "alohaSemanticGenome" in canonical_documents:
+        semantic = require_object(
+            json.loads((root / canonical_documents["alohaSemanticGenome"]).read_text(encoding="utf-8")),
+            "ALOHA-SEM-001",
+        )
+        graph = semantic.get("@graph")
+        if not isinstance(graph, list) or not graph:
+            fail("ALOHA-SEM-001 requires a nonempty graph")
+        nodes = [require_object(node, "semantic node") for node in graph]
+        ids = [node.get("@id") for node in nodes]
+        if any(not isinstance(i, str) or not i.startswith("aloha:") for i in ids):
+            fail("ALOHA-SEM-001 requires canonical identifiers")
+        if len(set(ids)) != len(ids):
+            fail("ALOHA-SEM-001 duplicate identifiers")
+        for node in nodes:
+            validate_declared_path(root, node.get("source"), "semantic source", expect_directory=False)
+            for ref in ([node["governedBy"]] if "governedBy" in node else []) + node.get("expressedThrough", []):
+                if require_object(ref, "semantic reference").get("@id") not in ids:
+                    fail("ALOHA-SEM-001 unresolved reference")
+        ceremony = next((node for node in nodes if node["@id"] == "aloha:UniversalCeremony"), None)
+        if ceremony is None or any(ceremony.get(key) is not False for key in (
+            "requiresReligiousBelief", "createsAdditionalGate", "executionAuthorized"
+        )):
+            fail("ALOHA-SEM-001 ceremony must not grant authority or impose belief or gates")
+
     return len(canonical_documents) + 1
 
 

@@ -155,3 +155,7 @@ For Genome Cortex and Living Tree of Life, a phase pair may label a directed rel
 Every new repository, document, app, manifest, and agent should reuse these terms unless there is a clear reason to introduce a new one.
 
 New terms should be added here before they become operational dependencies.
+
+## ALOHA-SEM-001: Living Semantic Genome
+
+The [JSON-LD vocabulary](manifests/aloha.ontology.jsonld) projects the [canonical doctrine](docs/regenerative-righteousness.md) into stable concept identifiers for discovery and reasoning. The namespace is an identifier, not a deployed endpoint claim. Preserve the existing twelve-stone register and source genealogy. Concepts describe founder interpretations, not exclusive Hawaiian definitions. Consumers must distinguish doctrine, hypotheses, evidence and executable authority; no inference from spiritual affiliation to authorization. Resolve identifiers locally without mandatory network calls. Pin source revisions when consuming across repositories.

@@ -22,7 +22,10 @@
     "contextualDebt": "docs/contextual-debt.md",
     "holographicTrustArchitecture": "docs/holographic-trust-architecture.md",
     "constitutionalHolographicTrustsChapter": "docs/constitutional-chapter-holographic-trusts.md",
-    "trustSeedTemplate": "templates/trust-seed/README.md"
+    "trustSeedTemplate": "templates/trust-seed/README.md",
+    "alohaDoctrine": "docs/regenerative-righteousness.md",
+    "alohaSemanticGenome": "manifests/aloha.ontology.jsonld",
+    "alohaMathematics": "docs/aloha-math-001.md"
   },
   "trustSeedPattern": {
     "templatePath": "templates/trust-seed",
