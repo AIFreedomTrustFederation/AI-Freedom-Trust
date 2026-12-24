@@ -115,6 +115,31 @@ The evolving public framing for the interconnected life of sovereign persons, co
 
 The divergence between authorized architectural knowledge and the canonical records or implementation evidence discoverable by an agent. A gap is not closed simply because a description was written; provenance, ownership, implementation relationships, contradictions, verification and exact revision must be reconciled. The lifecycle and measurement method are maintained in [CDR-001](docs/contextual-debt.md).
 
+### Twelve Living Validator Stones and Living Spectrum
+
+Founder-authorized extension of the Living Spectrum to twelve symbolic phases for complex relational and computational work. The One Eternal Scroll of ALOHA, section 15 (The Priestly Validator Architecture), establishes the Twelve Living Stones as harmonic validator principles. DreamWeaver: Expanded Author Review II, chapter 28, records the individual associations as historical research leads and the guild roles as creative proposals. Original transcript provenance remains to be reconciled. The following phase ordering and display palette are newly authorized design mappings, not historical quotations or optical measurements.
+
+| Phase | Stone | Display RGB hex | Covenant association | Proposed functional domain |
+| --- | --- | --- | --- | --- |
+| 0° | Diamond | #FFFFFF | Incorruptible clarity | Security and verification |
+| 30° | Sardius / Red Jasper | #D42B38 | Bloodline redemption | Life, healing and restoration |
+| 60° | Jacinth | #F47C22 | Joy circulation | Art and creativity |
+| 90° | Topaz | #E7B831 | Truth-inheritance | Truth and research |
+| 120° | Chrysolite | #A3C63C | Ancestral reclamation | Heritage and culture |
+| 150° | Chrysoprase | #75D89B | Breath abundance | Abundance and stewardship |
+| 180° | Emerald | #168A50 | Healed desire and heart breath | Ecology and regeneration |
+| 210° | Beryl | #43B7C0 | Gentle power and reconciliation | Peace and cooperation |
+| 240° | Sapphire | #2856CE | Wisdom blueprint | Knowledge and education |
+| 270° | Amethyst | #9156C9 | Royal mind | Wisdom and philosophy |
+| 300° | Agate | #A87960 | Unity in diversity | Diversity and community |
+| 330° | Onyx | #19191E | Generational memory | Memory and continuity |
+
+Preserve the existing seven-color foundational register and redshift/biological, blueshift/artificial, greenshift/creative intelligence semantics. Sardius, Sapphire and Emerald provide corresponding symbolic anchors; Diamond and Onyx anchor white and black. Synthesis remains the relational process. The twelve-phase register extends rather than silently replaces existing mappings.
+
+For phase index k in 0..11, theta_k = 2*pi*k/12. A task may carry a twelve-component relevance vector V = (v_0,...,v_11), with nonnegative dimensionless weights and explicitly defined measurement semantics. The vector is not a scalar authority score; its complex projection sum(v_k*exp(i*theta_k)) is lossy and must not replace the full vector. Recursive subdivisions have 12^n possible addresses at depth n (12, 144, 1728, 20736, 248832 for n=1..5); instantiate only relevant branches. These are semantic coordinates, not physical frequencies, quantum states, required validator identities or consensus thresholds.
+
+Genome Cortex, Aetherion, Genesis Experiment, DreamWeaver and Living Tree of Life may inherit these mappings through existing owner contracts and manifests. Use stable stone identifiers alongside colors for accessibility. Preserve consent, non-aggression, pluralism and existing technical acceptance boundaries. No spiritual affiliation, twelve-person quorum, additional approval gate or centralized service is required. Runtime adoption and empirical usefulness require separate evidence.
+
 ## Design Rule
 
 Every new repository, document, app, manifest, and agent should reuse these terms unless there is a clear reason to introduce a new one.
