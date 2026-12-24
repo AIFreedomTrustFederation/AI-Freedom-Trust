@@ -45,3 +45,37 @@ This acknowledgment recognizes intellectual and spiritual influence, not Federat
 - U.S. National Library of Medicine, Native Voices. [M. Kauila Clark interview collection](https://www.nlm.nih.gov/nativevoices/interviews/name/12/index.html), including [Creator and healing transcript](https://www.nlm.nih.gov/nativevoices/interviews/transcripts/28/index.html) and [Responsibility and connection with land](https://www.nlm.nih.gov/nativevoices/interviews/clips/19/index.html).
 - Catalyst Artistic Productions. [One Breath: One Life](https://www.catalystartproductions.com/one-breath-one-life-film.html), documentary project about Clark; co-producers Debra Denker and Kathe Boucha. Its account of Pāʻao is an attributed historical interpretation, not independent verification.
 - Hanabusa, C. (2018-03-15). [Honoring the Memory of Kahu Melvin Kauila Clark](https://www.govinfo.gov/content/pkg/CREC-2018-03-15/pdf/CREC-2018-03-15-pt1-PgE320-4.pdf). Congressional Record.
+
+
+## ALO’ha: civilization of sacred encounter
+
+Founder-directed extension, 2026-12-23. ALO’ha is not merely a greeting: it is the sacred manner in which we come face to face with conflict. Peace is not presumed from hospitality, silence, dependency or apparent compliance. Unity is not uniformity; reconciliation is not submission. All creation deserves respect because we belong to creation.
+
+This is an Infinitarian interpretation inspired in part by Kahu Kauila Clark, not a claim that Hawaiian aloha has only this meaning. Preserve the source genealogy above and respect Indigenous knowledge sovereignty.
+
+### Seven relational principles
+
+1. ALO’ha: encounter others with dignity, including adversaries.
+2. Ea: respect life, breath, sovereignty and ecological integrity.
+3. ʻIke: seek understanding, evidence and competing perspectives.
+4. Pono: confront injustice and pursue proportionate, righteous resolution.
+5. Kuleana: accept responsibility, accountability and repair.
+6. Mālama: protect and regenerate people, ecosystems and shared resources.
+7. Reconciliation: restore right relationships where possible without coerced agreement.
+
+### Distributed conflict transformation
+
+Use existing Federation interfaces and repository ownership, not a new central arbitration service. Distinguish disagreement, incompatible resource claims, security violations, ecological harm and aggression. Preserve dissent, provenance, uncertainty and independent evidence. Seek voluntary negotiation, bounded mediation, reversible experiments and proportionate protective measures. Never infer consent from silence or hospitality. Where reconciliation is impossible, permit safe separation, exit and continued coexistence. No religious test for access, rights or participation. Nonhuman interests require evidence-informed stewardship and representation, not fabricated consent.
+
+### Program integration and acceptance
+
+- Monolithic0de: distinguish conflicting intents from unauthorized mutations; enforce resource-local authority, concurrency, consent, least privilege, replay protection and proportionate containment. Test independent concurrent operations, genuine conflicts, withdrawal, recovery and adversarial behavior. Do not bypass the outstanding V26 security alert.
+- Mysterion: represent competing claims and their provenance without forced semantic collapse; preserve dissent, corrections and uncertainty in the Living Genome under CDR-001.
+- Aetherion: distinguish observed facts, interpretations, values and proposed resolutions; seek clarification and protect human agency; never claim agreement without evidence.
+- CircleUnchain: preserve signed, privacy-aware conflict and remediation evidence, competing claims, corrections and outcomes without permanent public exposure of private disputes.
+- Biozoe: investigate voluntary restorative contributions and ecological externalities; never monetize spiritual worth, reward manufactured conflict or impose compulsory religious participation.
+- Genesis Experiment: compare conflict avoidance, coercive resolution and consent-based restorative approaches in simulations; measure harm, autonomy, resource regeneration, unresolved disputes, distributional effects and recurrence. Publish limitations and negative results.
+- Living Tree and website: present the seven principles as a conceptual relational geometry, not a validated physical law; credit Clark and link this canonical doctrine.
+- Scroll of ALO’ha: reconcile with the existing twelve validator stones without inventing new canonical identities or replacing the established spectrum.
+
+Acceptance requires bounded tests, exact-source evidence and repository-specific review. Ecological respect does not imply all competing interests can be satisfied; document tradeoffs and uncertainty. Existing security and publication remediation remains the implementation priority. This doctrine commissions no new dependency, service, token or centralized gate.
