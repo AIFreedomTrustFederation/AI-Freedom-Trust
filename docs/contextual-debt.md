@@ -155,6 +155,25 @@ Downstream adoption should occur through existing genome references, repository 
 
 **We should dream without limits, engineer within evidence, and never confuse complexity with intelligence.**
 
+## Relational intelligence and transferable contextual understanding
+
+Extend existing Living Genome discovery into task-bounded contextual understanding. Genome Cortex denotes the proposed relational retrieval and reasoning capability over existing owner manifests, ontology, topology and evidence, not a new centralized service. Synthesis Intelligence denotes collaboration among differentiated intelligences; Creative Intelligence remains the greenshift terminology and synthesis the process. Do not conflate these with demonstrated consciousness or model-weight learning.
+
+### Native learning lifecycle
+
+1. Discover task-relevant canonical knowledge at identifiable revisions using existing manifests and owner contracts.
+2. Assemble bounded context with source locators, evidence class, authority, uncertainty and relevant relationships; retain contradictions rather than flattening them.
+3. Reason independently, distinguish retrieved facts from inference and proposed changes, and respect consent and non-aggression.
+4. Return verified discoveries to the owning repository through existing reconciliation and acceptance mechanisms. Preserve attribution, revision and supersession.
+5. Derive training examples only from authorized, appropriately licensed, privacy-reviewed material. Separate retrieval, session memory, feedback, fine-tuning and evaluation; none implies the others.
+6. Evaluate contextual transfer using held-out tasks across available models, including native Aetherion inference. Compare no-context and retrieved-context conditions for factual grounding, contradiction handling, source attribution, independent reasoning, task completion and resource cost. Prevent evaluation leakage and do not claim improved weights without actual training evidence.
+
+### Initial implementation sequence
+
+Inspect the current AIFT-OS native registry and inference interfaces, Aetherion owner contracts, and existing Mysterion discovery surfaces before selecting implementation paths. Reuse existing native retrieval and evidence mechanisms where present. Begin with one bounded cross-repository task and a reproducible context-transfer fixture, then expand based on measured outcomes. Preserve local-first operation, bounded memory, selective disclosure and offline usability. Never require full-genome loading or a single provider, coordinator or model to complete ordinary work.
+
+Mysterion reconciles relationships; Booksmith preserves approved knowledge; Aetherion researches retrieval and training; Hermes independently verifies transfer; ALIA observes deployed behavior. These are existing functions, not serial gates. No new mandatory service, dependency, centralized archive or training pipeline is authorized by this documentation alone.
+
 ## Acceptance
 
 Documentation changes must pass repository-specific validation, diff review and exact-head readback. Implementation claims require relevant tests and independent evidence; production claims require current production observation. Reuse the existing coordination ledger, issue 82 in www.aifreedomtrust.com, and existing automation identities. No new knowledge service, external dependency or duplicate archive is required.
