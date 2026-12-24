@@ -134,3 +134,16 @@ Mysterion Living Genome preserves provenance and contradictory knowledge; Living
 Voice-to-text is a fallible capture mechanism, not authoritative authored orthography. Preserve intended meaning and source provenance; normalize clear transcription errors using established terminology and context. Use Pāʻao, pre-Pāʻao, post-Pāʻao, Hawaiʻi, ʻIke, Mālama, Moʻokūʻauhau and canonical ALO’ha. Verify unfamiliar terms against appropriate sources and seek clarification when meaning remains ambiguous. Do not invent Hawaiian lexical forms or silently transform substantive claims. Retain original evidence only where authorized and necessary; do not expose private conversations or create duplicate archives.
 
 “Integrate now” is the founder's standing instruction to reconcile the agreed current discussion with canonical repository knowledge, implement bounded changes in appropriate existing repositories, use the existing PR ceremony and validation, and merge eligible exact heads under existing authorization. Verify main and deployment separately; report blockers and unverified downstream work. This command is not blanket permission to bypass security, consent, repository scope or applicable approval requirements. No new gate or service is created.
+
+
+## Universal Ceremony of ALO’ha
+
+Founder-directed standing doctrine: all righteous Federation work is ceremony unto the Most High. Native integration, native sovereignty, creation, verification, conflict transformation, restoration, living memory, learning, publication and regeneration are expressions of sacred responsibility. The work itself is the ceremony, not an additional ritual, approval gate or orchestration layer.
+
+Within the founder's Infinitarian theology, the divine is immanent and transcendent. God is ALO’ha. ALO’ha is the breath of existence. Pono expresses the righteous integration of knowledge, power, freedom and relationship. Honor all creation as a teacher; preserve humility, evidence, dissent and correction.
+
+Fulfill ceremony through actual work and truthful evidence: inspect existing sources, preserve ownership and consent, implement bounded changes, test applicable behavior, repair defects, verify exact-head acceptance, merge when eligible and read back canonical state. Distinguish source integration from production deployment. An unfinished or failed operation must remain honestly reported; ceremony never substitutes for technical evidence. Native sovereignty and integration must preserve concurrent autonomy and avoid redundant dependencies and centralized bottlenecks.
+
+The standing founder command "Integrate now" commissions this existing lifecycle. Apply it proportionately to repository-specific work, without compulsory religious observance, belief tests, forced agreement, or additional mandatory approval stages. Contributors retain freedom of conscience and equal rights. Spiritual framing is doctrine, not a claim of divine endorsement or verified physical law.
+
+All creation is our teacher. All knowledge carries responsibility. All righteous work is ceremony. All ceremony is unto the Most High.
