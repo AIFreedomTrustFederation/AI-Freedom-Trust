@@ -9,7 +9,11 @@
     "expressedThrough": "aloha:expressedThrough",
     "requiresReligiousBelief": "aloha:requiresReligiousBelief",
     "createsAdditionalGate": "aloha:createsAdditionalGate",
-    "executionAuthorized": "aloha:executionAuthorized"
+    "executionAuthorized": "aloha:executionAuthorized",
+    "wealthDimensions": "aloha:wealthDimensions",
+    "recognizesResourceLimits": "aloha:recognizesResourceLimits",
+    "guaranteesFinancialReturns": "aloha:guaranteesFinancialReturns",
+    "humanWorthIsMonetary": "aloha:humanWorthIsMonetary"
   },
   "@graph": [
     {
@@ -186,6 +190,145 @@
       "requiresReligiousBelief": false,
       "createsAdditionalGate": false,
       "executionAuthorized": false
+    },
+    {
+      "@id": "aloha:Love",
+      "@type": "aloha:Concept",
+      "name": "Love",
+      "description": "Care and dignity",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Fellowship",
+      "@type": "aloha:Concept",
+      "name": "Fellowship",
+      "description": "Voluntary shared participation",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Friendship",
+      "@type": "aloha:Concept",
+      "name": "Friendship",
+      "description": "Reciprocal relationship beyond transaction",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Hospitality",
+      "@type": "aloha:Concept",
+      "name": "Hospitality",
+      "description": "Welcome without presumed consent",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Generosity",
+      "@type": "aloha:Concept",
+      "name": "Generosity",
+      "description": "Voluntary sharing",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:CommercialExchange",
+      "@type": "aloha:Concept",
+      "name": "Commercial exchange",
+      "description": "Voluntary exchange with potential benefits and harms",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Enterprise",
+      "@type": "aloha:Concept",
+      "name": "Enterprise",
+      "description": "Sovereign productive activity",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:CapitalAccumulation",
+      "@type": "aloha:Concept",
+      "name": "Capital accumulation",
+      "description": "Accumulation of economic resources subject to stewardship",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Regeneration",
+      "@type": "aloha:Concept",
+      "name": "Regeneration",
+      "description": "Renewal of living systems",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:GenerativeCommerce",
+      "@type": "aloha:Concept",
+      "name": "Generative commerce",
+      "description": "Responsible exchange as ceremony",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:InfiniteGenerativeWealth",
+      "@type": "aloha:Doctrine",
+      "name": "Law of Infinite Generative Wealth",
+      "description": "Open-ended creative potential through righteous relationships; not unlimited resources or guaranteed returns.",
+      "classification": "economic-philosophical-doctrine",
+      "source": "docs/regenerative-righteousness.md",
+      "governedBy": {
+        "@id": "aloha:RighteousIntegration"
+      },
+      "expressedThrough": [
+        {
+          "@id": "aloha:Love"
+        },
+        {
+          "@id": "aloha:Fellowship"
+        },
+        {
+          "@id": "aloha:Friendship"
+        },
+        {
+          "@id": "aloha:Hospitality"
+        },
+        {
+          "@id": "aloha:Generosity"
+        },
+        {
+          "@id": "aloha:CommercialExchange"
+        },
+        {
+          "@id": "aloha:Enterprise"
+        },
+        {
+          "@id": "aloha:CapitalAccumulation"
+        },
+        {
+          "@id": "aloha:Regeneration"
+        },
+        {
+          "@id": "aloha:GenerativeCommerce"
+        }
+      ],
+      "wealthDimensions": [
+        "relational",
+        "intellectual",
+        "creative",
+        "economic",
+        "ecological",
+        "cultural",
+        "physical",
+        "spiritual"
+      ],
+      "recognizesResourceLimits": true,
+      "guaranteesFinancialReturns": false,
+      "humanWorthIsMonetary": false,
+      "executionAuthorized": false,
+      "requiresReligiousBelief": false,
+      "createsAdditionalGate": false
     }
   ]
 }
