@@ -123,3 +123,5 @@ Follow the proposed [constitutional sovereignty doctrine](docs/constitutional-ch
 ## Sacred Encounter and Relational Sovereignty
 
 Apply the [Ceremony of Sovereign Integration](docs/regenerative-righteousness.md#ceremony-of-sovereign-integration-existing-pr-lifecycle) within existing PR review, validation, merge and CDR-001 practices. Preserve dissent, provenance, human connection, consent and exact-head evidence. No new gate, mandatory religious observance or centralized authority is introduced.
+
+Follow [transcription integrity and founder integration command](docs/regenerative-righteousness.md#transcription-integrity-and-founder-integration-command) and [Law of Conscious Integration](docs/regenerative-righteousness.md#law-of-conscious-integration). Treat voice transcription as fallible; preserve canonical spelling and clarify unresolved meaning. Execute bounded integration through existing authorized PR and validation processes.
