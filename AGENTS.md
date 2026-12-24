@@ -99,3 +99,17 @@ Every handoff should state:
 ## Living Knowledge Convergence (CDR-001)
 
 Follow [CDR-001](docs/contextual-debt.md) when recovering architectural decisions or changing Federation knowledge. Inspect canonical domain documentation and implementation before acting; reconcile affected knowledge with the change, preserve provenance and unresolved conflicts, and report verification boundaries. This supplements existing consent, validation and stewardship requirements; it introduces no new centralized authority.
+
+## Intellectual Humility and Architectural Simplicity
+
+Apply these principles within existing stewardship and CDR-001 processes; they create no new approval gate, role, service, or mandatory report.
+
+- Challenge assumptions, including those of founders and agents, using evidence and respectful dissent. Constructive humor and satire may expose contradictions in ideas and systems; never use them to harass people or disclose private information.
+- Prefer the smallest sufficient correction. Remove unnecessary complexity and reuse existing capabilities before proposing new abstractions, dependencies, or infrastructure.
+- Keep local defects local unless evidence establishes a systemic cause. Separate necessary remediation from optional architectural evolution.
+- Distinguish working implementations, verified outcomes, hypotheses, and aspirational terminology. Naming a capability does not establish its existence.
+- Keep authorization, verification, and coordination proportional to risk without bypassing existing security, consent, or acceptance requirements. Avoid unnecessary serial dependencies and single-person bottlenecks.
+- Preserve sustainable human participation and asynchronous continuity; do not make constant individual availability a condition of ordinary progress.
+- When useful, explain why a simpler alternative is insufficient in the existing change description. Do not introduce a separate compliance workflow to enforce simplicity.
+
+The Federation must never become so impressed with its own intelligence that it loses its common sense.
