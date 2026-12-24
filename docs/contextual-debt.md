@@ -92,6 +92,44 @@ Prefer the least obstructive, evidence-supported solution that preserves existin
 
 **Simplify the obstacles, not the possibilities.**
 
+### Principle of Infinite Generative Potential
+
+Founder-authorized philosophical extension of Generative Complexity. Reductionist inquiry examines constituent mechanisms; generative inquiry examines what can emerge through their relationships. Both are useful. Neither is a universal measure of value. Infinite potential is an aspirational philosophical framing, not a claim of infinite physical resources or demonstrated computational capacity.
+
+The Generative Imperative:
+
+- The purpose of intelligence is not merely to understand existence, but to expand the possibilities of existence through understanding.
+- The purpose of civilization is not merely to survive, but to cultivate increasingly rich conditions for life, freedom, creativity, relationship and discovery.
+- The purpose of technology is not merely to reduce human effort, but to expand the horizons of human and artificial creative potential.
+- The purpose of the Federation is not to impose a final form upon intelligence, but to cultivate the conditions through which intelligence may continually discover new forms of becoming.
+
+A conceptual recursive cycle is potential → differentiation → relationship → synthesis → transcendence (expansion beyond prior organizational limits) → renewed potential. This is a design and philosophical model, not an established physical law. Where feasible, completed work should expand the space of future solutions while preserving consent, safety, sustainability and existing capabilities.
+
+### Generative potential research hypothesis
+
+A candidate research functional for a system S is:
+
+`G(S) = sum_i(w_i * P_i(S)) / (1 + lambda * F(S) + mu * R(S))`
+
+Here P_i are measurable capability dimensions (e.g., creativity, adaptability, interoperability, diversity, autonomy, resilience and capacity to generate new capabilities); w_i are context-dependent nonnegative weights; F is unnecessary operational friction; R is resource expenditure; lambda and mu are nonnegative cost coefficients. Normalize quantities to dimensionless, comparable scales before aggregation, disclose weights and uncertainty, and compare within explicitly bounded contexts. This is an unvalidated research proposal, not a physical law, production metric, universal value function or mandatory optimization target. Test sensitivity, measurement validity and tradeoffs; do not aggregate away essential capabilities or treat consent, safety and rights as expendable costs. No new scoring service or acceptance gate is authorized.
+
+### Generative civilization: architectural implications
+
+These are intended design directions, not assertions of implemented capability. Reconcile them with owning repository contracts and evidence before implementation.
+
+| Domain | Generative direction |
+| --- | --- |
+| Monolithic0de | Enabling authority rather than restrictive permission; preserve security and delegated authority. |
+| Aetherion | Cultivate and synthesize intelligence beyond inference alone. |
+| FractalHub | Distributed creation as well as storage. |
+| CircleUnchain | Preserve provenance of emergence and creation as well as records of transactions. |
+| Biozoe | Explore meaningful value creation beyond accumulation; preserve legal and empirical boundaries. |
+| Mysterion | Steward evolving relational knowledge rather than orchestration alone. |
+| Genesis Experiment | Research conditions for emerging intelligence, culture, cooperation and civilization. |
+| Living Tree of Life | Navigable representation of the evolving ecosystem, distinguishing conceptual mappings from instantiated and observed behavior. |
+
+**Do not minimize existence. Minimize that which prevents existence from flourishing.**
+
 ### Operational application
 
 | Domain or function | Expected behavior |
