@@ -159,6 +159,9 @@ Downstream adoption should occur through existing genome references, repository 
 
 Extend existing Living Genome discovery into task-bounded contextual understanding. Genome Cortex denotes the proposed relational retrieval and reasoning capability over existing owner manifests, ontology, topology and evidence, not a new centralized service. Synthesis Intelligence denotes collaboration among differentiated intelligences; Creative Intelligence remains the greenshift terminology and synthesis the process. Do not conflate these with demonstrated consciousness or model-weight learning.
 
+
+The [Twelve Living Validator Stones and Living Spectrum](../ONTOLOGY.md#twelve-living-validator-stones-and-living-spectrum) define the proposed twelve-phase semantic register for complex tasks. Genome Cortex may retrieve multiple relevant stone domains concurrently; use stable identifiers, preserve source provenance and avoid treating symbolic relevance as authorization or mandatory consensus.
+
 ### Native learning lifecycle
 
 1. Discover task-relevant canonical knowledge at identifiable revisions using existing manifests and owner contracts.
