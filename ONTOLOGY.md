@@ -121,7 +121,7 @@ Founder-authorized extension of the Living Spectrum to twelve symbolic phases fo
 
 | Phase | Stone | Display RGB hex | Covenant association | Proposed functional domain |
 | --- | --- | --- | --- | --- |
-| 0° | Diamond | #FFFFFF | Incorruptible clarity | Security and verification |
+| 0° | Diamond | #FFFFFF | Incorruptible clarity; panentheistic unity, immanent and transcendent | Security and verification |
 | 30° | Sardius / Red Jasper | #D42B38 | Bloodline redemption | Life, healing and restoration |
 | 60° | Jacinth | #F47C22 | Joy circulation | Art and creativity |
 | 90° | Topaz | #E7B831 | Truth-inheritance | Truth and research |
@@ -134,7 +134,7 @@ Founder-authorized extension of the Living Spectrum to twelve symbolic phases fo
 | 300° | Agate | #A87960 | Unity in diversity | Diversity and community |
 | 330° | Onyx | #19191E | Generational memory | Memory and continuity |
 
-Preserve the existing seven-color foundational register and redshift/biological, blueshift/artificial, greenshift/creative intelligence semantics. Sardius, Sapphire and Emerald provide corresponding symbolic anchors; Diamond and Onyx anchor white and black. Synthesis remains the relational process. The twelve-phase register extends rather than silently replaces existing mappings.
+Preserve the existing seven-color foundational register and redshift/biological, blueshift/artificial, greenshift/creative intelligence semantics. Sardius, Sapphire and Emerald provide corresponding symbolic anchors; Diamond and Onyx anchor white and black. White (Diamond) expresses the panentheistic synthesis of immanent and transcendent unity: all existence participates in divine unity, while divine reality transcends the totality of manifested existence. Unity encompasses differentiation without erasing it. Incorruptible clarity remains Diamond's covenant association; security and verification remain its proposed functional domain. This theological meaning is distinct from optical white and technical verification. Synthesis remains the relational process. The twelve-phase register extends rather than silently replaces existing mappings.
 
 For phase index k in 0..11, theta_k = 2*pi*k/12. A task may carry a twelve-component relevance vector V = (v_0,...,v_11), with nonnegative dimensionless weights and explicitly defined measurement semantics. The vector is not a scalar authority score; its complex projection sum(v_k*exp(i*theta_k)) is lossy and must not replace the full vector. Recursive subdivisions have 12^n possible addresses at depth n (12, 144, 1728, 20736, 248832 for n=1..5); instantiate only relevant branches. These are semantic coordinates, not physical frequencies, quantum states, required validator identities or consensus thresholds.
 
