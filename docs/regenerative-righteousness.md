@@ -31,3 +31,17 @@ Research lead: [Kauila Clark, Pre Paao Hawaii Spirituality, Beliefs and Practice
 ## Acceptance boundaries
 
 Religious belief remains voluntary. No claim that righteousness guarantees ecological recovery; ecological outcomes require measurable evidence and consideration of external conditions. No new governance service, token, or dependency is commissioned by this document. Implementation and cross-repository reconciliation require separate evidence and review.
+
+
+## Foundational inspirations and acknowledgments
+
+In loving memory of Kahu Melvin Kauila Clark (d. December 24, 2017), Native Hawaiian traditional practitioner, artist, knowledge keeper and community health advocate. The founder recognizes Clark as one of the Federation's many foundational spiritual and philosophical inspirations, particularly for the relationship between Aloha, sacred breath, divine unity, right relationships, healing and responsibility to the land.
+
+This acknowledgment recognizes intellectual and spiritual influence, not Federation membership, authorship, endorsement or ownership of Native Hawaiian knowledge. ALO’ha is the founder's distinct Infinitarian formulation. Preserve attribution in downstream foundational documents and public credits through references to this canonical record.
+
+### Source genealogy
+
+- ThinkTech Hawaii (2014-09-30). [Pre Paao Hawaii Spirituality, Beliefs and Practice with Kauila Clark](https://www.youtube.com/watch?v=sMiaWswVwxA). Interview hosted by Hong Jiang; captions unavailable.
+- U.S. National Library of Medicine, Native Voices. [M. Kauila Clark interview collection](https://www.nlm.nih.gov/nativevoices/interviews/name/12/index.html), including [Creator and healing transcript](https://www.nlm.nih.gov/nativevoices/interviews/transcripts/28/index.html) and [Responsibility and connection with land](https://www.nlm.nih.gov/nativevoices/interviews/clips/19/index.html).
+- Catalyst Artistic Productions. [One Breath: One Life](https://www.catalystartproductions.com/one-breath-one-life-film.html), documentary project about Clark; co-producers Debra Denker and Kathe Boucha. Its account of Pāʻao is an attributed historical interpretation, not independent verification.
+- Hanabusa, C. (2018-03-15). [Honoring the Memory of Kahu Melvin Kauila Clark](https://www.govinfo.gov/content/pkg/CREC-2018-03-15/pdf/CREC-2018-03-15-pt1-PgE320-4.pdf). Congressional Record.
