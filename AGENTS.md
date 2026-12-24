@@ -112,4 +112,6 @@ Apply these principles within existing stewardship and CDR-001 processes; they c
 - Preserve sustainable human participation and asynchronous continuity; do not make constant individual availability a condition of ordinary progress.
 - When useful, explain the capabilities, tradeoffs and generative value of alternatives in the existing change description. Do not introduce a separate compliance workflow. Follow the [Principle of Generative Complexity](docs/contextual-debt.md#principle-of-generative-complexity).
 
+Treat the [Principle of Infinite Generative Potential](docs/contextual-debt.md#principle-of-infinite-generative-potential) as a philosophical and design direction: expand future possibilities where feasible, distinguish research hypotheses from verified capabilities, and preserve human agency, consent, security and resource boundaries. Do not turn the proposed generative functional into a mandatory score or approval gate.
+
 The Federation must never become so impressed with its own intelligence that it loses its common sense.
