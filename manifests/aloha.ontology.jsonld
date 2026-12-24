@@ -1,0 +1,191 @@
+{
+  "@context": {
+    "aloha": "https://aifreedomtrust.com/ontology/aloha#",
+    "name": "https://schema.org/name",
+    "description": "https://schema.org/description",
+    "classification": "aloha:classification",
+    "source": "aloha:source",
+    "governedBy": "aloha:governedBy",
+    "expressedThrough": "aloha:expressedThrough",
+    "requiresReligiousBelief": "aloha:requiresReligiousBelief",
+    "createsAdditionalGate": "aloha:createsAdditionalGate",
+    "executionAuthorized": "aloha:executionAuthorized"
+  },
+  "@graph": [
+    {
+      "@id": "aloha:SacredEncounter",
+      "@type": "aloha:Concept",
+      "name": "ALO’ha",
+      "description": "Sacred encounter with dignity, including conflict",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:RighteousIntegration",
+      "@type": "aloha:Concept",
+      "name": "Pono",
+      "description": "Discern consequences and integrate without legitimizing harm",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Sovereignty",
+      "@type": "aloha:Concept",
+      "name": "Ea",
+      "description": "Respect life, autonomy and consent",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Understanding",
+      "@type": "aloha:Concept",
+      "name": "ʻIke",
+      "description": "Learn from evidence and creation",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Responsibility",
+      "@type": "aloha:Concept",
+      "name": "Kuleana",
+      "description": "Accountability and repair",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Stewardship",
+      "@type": "aloha:Concept",
+      "name": "Mālama",
+      "description": "Protect and regenerate",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Genealogy",
+      "@type": "aloha:Concept",
+      "name": "Moʻokūʻauhau",
+      "description": "Preserve provenance without inherited supremacy",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:LivingNarrative",
+      "@type": "aloha:Concept",
+      "name": "Moʻolelo",
+      "description": "Stories and lived experience with consent",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:IntegratedUnderstanding",
+      "@type": "aloha:Concept",
+      "name": "White synthesis",
+      "description": "Integrate without erasure",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:InfinitePotential",
+      "@type": "aloha:Concept",
+      "name": "Black shift",
+      "description": "Renewal; darkness is not inherently evil",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:NativeIntegration",
+      "@type": "aloha:Concept",
+      "name": "Native integration",
+      "description": "Reconcile compatible capabilities",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:NativeSovereignty",
+      "@type": "aloha:Concept",
+      "name": "Native sovereignty",
+      "description": "Resource-local autonomy",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Verification",
+      "@type": "aloha:Concept",
+      "name": "Verification",
+      "description": "Evidence before claims",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Restoration",
+      "@type": "aloha:Concept",
+      "name": "Restoration",
+      "description": "Repair without concealing history",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:Publication",
+      "@type": "aloha:Concept",
+      "name": "Publication",
+      "description": "Responsible sharing",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:RelationalSovereignty",
+      "@type": "aloha:Concept",
+      "name": "Relational sovereignty",
+      "description": "Autonomy without abandonment",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:ConsciousIntegration",
+      "@type": "aloha:Concept",
+      "name": "Conscious integration",
+      "description": "Understand contradictions without legitimizing harm",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:InfiniteLearning",
+      "@type": "aloha:Concept",
+      "name": "Infinite learning",
+      "description": "Humility before all creation",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md"
+    },
+    {
+      "@id": "aloha:UniversalCeremony",
+      "@type": "aloha:Doctrine",
+      "name": "Universal Ceremony of ALO’ha",
+      "description": "All righteous work is ceremony unto the Most High.",
+      "classification": "theological-doctrine",
+      "source": "docs/regenerative-righteousness.md",
+      "governedBy": {
+        "@id": "aloha:RighteousIntegration"
+      },
+      "expressedThrough": [
+        {
+          "@id": "aloha:NativeIntegration"
+        },
+        {
+          "@id": "aloha:NativeSovereignty"
+        },
+        {
+          "@id": "aloha:Verification"
+        },
+        {
+          "@id": "aloha:Restoration"
+        },
+        {
+          "@id": "aloha:Publication"
+        }
+      ],
+      "requiresReligiousBelief": false,
+      "createsAdditionalGate": false,
+      "executionAuthorized": false
+    }
+  ]
+}
