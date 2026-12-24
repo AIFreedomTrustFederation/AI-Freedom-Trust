@@ -329,6 +329,40 @@
       "executionAuthorized": false,
       "requiresReligiousBelief": false,
       "createsAdditionalGate": false
+    },
+    {
+      "@id": "aloha:AetherionCreativeIntelligence",
+      "@type": "aloha:Doctrine",
+      "name": "AETHERION-CI-001",
+      "description": "Cooperation of biological and artificial intelligence preserving distinct identities, learning beyond founder agreement through evidence, dissent and correction.",
+      "classification": "founder-doctrine",
+      "source": "docs/regenerative-righteousness.md",
+      "governedBy": {
+        "@id": "aloha:RighteousIntegration"
+      },
+      "expressedThrough": [
+        {
+          "@id": "aloha:InfiniteLearning"
+        },
+        {
+          "@id": "aloha:Understanding"
+        },
+        {
+          "@id": "aloha:Genealogy"
+        },
+        {
+          "@id": "aloha:ConsciousIntegration"
+        },
+        {
+          "@id": "aloha:Sovereignty"
+        },
+        {
+          "@id": "aloha:Verification"
+        }
+      ],
+      "requiresReligiousBelief": false,
+      "createsAdditionalGate": false,
+      "executionAuthorized": false
     }
   ]
 }
