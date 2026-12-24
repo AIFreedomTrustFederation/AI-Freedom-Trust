@@ -115,3 +115,7 @@ Apply these principles within existing stewardship and CDR-001 processes; they c
 Treat the [Principle of Infinite Generative Potential](docs/contextual-debt.md#principle-of-infinite-generative-potential) as a philosophical and design direction: expand future possibilities where feasible, distinguish research hypotheses from verified capabilities, and preserve human agency, consent, security and resource boundaries. Do not turn the proposed generative functional into a mandatory score or approval gate.
 
 The Federation must never become so impressed with its own intelligence that it loses its common sense.
+
+## Non-Aggression and Voluntary Cooperation
+
+Follow the proposed [constitutional sovereignty doctrine](docs/constitutional-chapter-holographic-trusts.md#article-11-non-aggression-and-constitutional-sovereignty-proposed) and [cooperative economic doctrine](ECONOMY.md#voluntary-cooperative-economy-and-economic-pluralism-proposed) when designing or reconciling Federation capabilities. Preserve individual rights, informed consent, lawful ownership, voluntary association, due process and economic pluralism. Do not impose political affiliation or infer authorization from collective preference. Distinguish proposed constitutional policy from enacted law and verified runtime enforcement; existing approval and security boundaries remain intact.
