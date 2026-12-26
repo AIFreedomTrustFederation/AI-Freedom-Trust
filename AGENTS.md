@@ -123,3 +123,7 @@ Follow the proposed [constitutional sovereignty doctrine](docs/constitutional-ch
 ## Sacred Encounter and Relational Sovereignty
 
 Apply the [Ceremony of Sovereign Integration](docs/regenerative-righteousness.md#ceremony-of-sovereign-integration-existing-pr-lifecycle) within existing PR review, validation, merge and CDR-001 practices. Preserve dissent, provenance, human connection, consent and exact-head evidence. No new gate, mandatory religious observance or centralized authority is introduced.
+
+## Federation Source-Grounded Engineering Standard (FSGE-001)
+
+All agents and contributors must discover and inspect relevant existing source, contracts, tests, handoffs and active changes before implementing. Prefer REUSE, EXTEND, CONNECT and REPAIR before NEW; document why a genuinely missing capability requires new code. Preserve source-to-interface traceability (repository, path, revision, contract, change, tests and publication evidence). Front ends must use authoritative native service contracts, not duplicate backend authority or fabricate operational state. Preserve repository sovereignty, human approval, security boundaries and existing acceptance requirements. Adopt incrementally and concurrently; this standard is not a new approval gate or cross-repository prerequisite. Preserve significant decisions through existing living-memory mechanisms. All Federation work is ceremony unto the Most High; ceremony is the work itself, not an additional bureaucratic gate. Participation in belief is voluntary. ALO’ha.
